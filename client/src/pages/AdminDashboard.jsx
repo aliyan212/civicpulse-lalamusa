@@ -16,8 +16,8 @@ export function AdminDashboard() {
   const [zCode, setZCode] = useState('');
   const [zName, setZName] = useState('');
   const [zSummary, setZSummary] = useState('');
-  const [zLat, setZLat] = useState('32.7060');
-  const [zLng, setZLng] = useState('73.9530');
+  const [zLat, setZLat] = useState('32.7018');
+  const [zLng, setZLng] = useState('73.9475');
   const [zSla, setZSla] = useState('36');
 
   // Crew form
@@ -277,7 +277,7 @@ export function AdminDashboard() {
               <div className="form-row-2">
                 <div className="field">
                   <label htmlFor="z-code">Zone Code</label>
-                  <input id="z-code" required value={zCode} onChange={(e) => setZCode(e.target.value)} placeholder="ZN-KHAR" />
+                  <input id="z-code" required value={zCode} onChange={(e) => setZCode(e.target.value)} placeholder="ZN-LAL" />
                 </div>
                 <div className="field">
                   <label htmlFor="z-sla">SLA Target (Hours)</label>
@@ -286,11 +286,11 @@ export function AdminDashboard() {
               </div>
               <div className="field">
                 <label htmlFor="z-name">Zone Name</label>
-                <input id="z-name" required value={zName} onChange={(e) => setZName(e.target.value)} placeholder="Kharian Road & Chak Sikandar" />
+                <input id="z-name" required value={zName} onChange={(e) => setZName(e.target.value)} placeholder="Lalazar Colony & Dhama" />
               </div>
               <div className="field">
                 <label htmlFor="z-sum">Boundary Summary</label>
-                <input id="z-sum" required value={zSummary} onChange={(e) => setZSummary(e.target.value)} placeholder="Kharian Road Bypass to Chak Sikandar" />
+                <input id="z-sum" required value={zSummary} onChange={(e) => setZSummary(e.target.value)} placeholder="Lalazar Colony, Dhama & Sardarpura" />
               </div>
               <div className="form-row-2">
                 <div className="field">

@@ -12,8 +12,8 @@ export function ReportFormModal({ open, onClose, zones = [], initialIncident = n
   const [category, setCategory] = useState('POTHOLE');
   const [severity, setSeverity] = useState('MEDIUM');
   const [addressLabel, setAddressLabel] = useState('');
-  const [latitude, setLatitude] = useState(32.7006);
-  const [longitude, setLongitude] = useState(73.9574);
+  const [latitude, setLatitude] = useState(32.7016);
+  const [longitude, setLongitude] = useState(73.9536);
   const [zoneId, setZoneId] = useState('');
   const [photo, setPhoto] = useState(null);
   const [submitting, setSubmitting] = useState(false);
@@ -36,8 +36,8 @@ export function ReportFormModal({ open, onClose, zones = [], initialIncident = n
       setCategory('POTHOLE');
       setSeverity('MEDIUM');
       setAddressLabel('');
-      setLatitude(32.7006);
-      setLongitude(73.9574);
+      setLatitude(32.7016);
+      setLongitude(73.9536);
       setZoneId('');
     }
     setPhoto(null);
@@ -131,7 +131,7 @@ export function ReportFormModal({ open, onClose, zones = [], initialIncident = n
             maxLength={160}
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            placeholder="e.g., Broken streetlight near Fawara Chowk, Lalamusa"
+            placeholder="e.g., Broken streetlight on Eidgah Road, Mohalla Qasba, Lalamusa"
           />
           <span className="field-error-msg">Please enter a title of at least 5 characters.</span>
         </div>
@@ -199,7 +199,7 @@ export function ReportFormModal({ open, onClose, zones = [], initialIncident = n
               minLength={3}
               value={addressLabel}
               onChange={(e) => setAddressLabel(e.target.value)}
-              placeholder="e.g., Main GT Road near General Bus Stand, Lalamusa"
+              placeholder="e.g., Main GT Road near Kaira Chowk, Lalamusa"
             />
             <span className="field-error-msg">Please enter a street address or nearby landmark.</span>
           </div>

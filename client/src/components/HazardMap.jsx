@@ -22,8 +22,8 @@ export function HazardMap({
   selectedCoords = null,
   onPickCoords = null,
   onSelectPin = null,
-  center = [32.7006, 73.9574],
-  zoom = 14,
+  center = [32.7016, 73.9536],
+  zoom = 15,
 }) {
   const containerRef = useRef(null);
   const mapRef = useRef(null);
@@ -82,7 +82,7 @@ export function HazardMap({
 
     for (const z of zones) {
       L.circle([z.centerLat, z.centerLng], {
-        radius: 420,
+        radius: 260,
         color: '#0891b2',
         weight: 1.2,
         dashArray: '4,4',

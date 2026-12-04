@@ -74,12 +74,12 @@ Matches **Appendix A** of `docs/CivicPulse_Project_Report.pdf`. You can also cli
 
 | Role | Full Name | Email | Password | What You Can Test Immediately |
 |---|---|---|---|---|
-| **Municipal Admin** | Sadia Chaudhry | `admin@civicpulse.pk` | `Admin@123` | SLA Analytics, Lalamusa District Zones CRUD, Field Crews CRUD, User Role & Crew Management |
-| **Dispatch Officer** | Bilal Gondal | `dispatch@civicpulse.pk` | `Dispatch@123` | Merge nearby GT Road Bus Stand duplicate potholes (`CP-2026-0001` & `CP-2026-0002`), Triage `CP-2026-0003`, Dispatch Crews |
-| **Field Technician** | Tariq Mahmood | `tech.roads@civicpulse.pk` | `Tech@123` | Assigned `CRW-ROAD-01` (`DO-2026-0002` `IN_PROGRESS` at Sabzi Mandi): upload `AFTER` proof & complete order |
-| **Field Technician** | Usman Warraich | `tech.elec@civicpulse.pk` | `Tech@123` | Assigned `CRW-ELEC-02` (`DO-2026-0001` `ASSIGNED` on Railway Road): accept, start repair, upload proofs |
-| **Citizen** | Ayesha Butt | `ayesha@example.pk` | `Citizen@123` | Confirm or Reopen `CP-2026-0006` (Fawara Chowk `PENDING_CONFIRMATION` with BEFORE/AFTER proofs); edit/delete `CP-2026-0001` |
-| **Citizen** | Hamza Cheema | `hamza@example.pk` | `Citizen@123` | Submit new geo-tagged Lalamusa reports; inspect verified closed report `CP-2026-0007` |
+| **Municipal Admin** | Sadia Chaudhry | `admin@civicpulse.pk` | `Admin@123` | SLA Analytics, MC Lalamusa Zones CRUD, Field Crews CRUD, User Role & Crew Management |
+| **Dispatch Officer** | Bilal Gondal | `dispatch@civicpulse.pk` | `Dispatch@123` | Merge nearby Kaira Chowk GT Road duplicate potholes (`CP-2026-0001` & `CP-2026-0002`), Triage `CP-2026-0003` (Eidgah Road), Dispatch Crews |
+| **Field Technician** | Tariq Mahmood | `tech.roads@civicpulse.pk` | `Tech@123` | Assigned `CRW-ROAD-01` (`DO-2026-0002` `IN_PROGRESS` on Gulberg Road): upload `AFTER` proof & complete order |
+| **Field Technician** | Usman Warraich | `tech.elec@civicpulse.pk` | `Tech@123` | Assigned `CRW-ELEC-02` (`DO-2026-0001` `ASSIGNED` at Lalamusa Railway Station): accept, start repair, upload proofs |
+| **Citizen** | Ayesha Butt | `ayesha@example.pk` | `Citizen@123` | Confirm or Reopen `CP-2026-0006` (Kaira Chowk `PENDING_CONFIRMATION` with BEFORE/AFTER proofs); edit/delete `CP-2026-0001` |
+| **Citizen** | Hamza Cheema | `hamza@example.pk` | `Citizen@123` | Submit new geo-tagged Lalamusa reports; inspect verified closed Committee Mohalla report `CP-2026-0007` |
 
 ---
 

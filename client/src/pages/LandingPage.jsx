@@ -31,7 +31,7 @@ export function LandingPage({ onNavigate }) {
           <div>
             <span className="hero-eyebrow">
               <span className="live-dot" aria-hidden="true" />
-              Lalamusa, Punjab · Live TMA Network
+              Lalamusa, Punjab · Municipal Committee Network
             </span>
             <h1>Municipal Hazard Reporting &amp; Verified Crew Dispatch</h1>
             <p>
@@ -69,7 +69,7 @@ export function LandingPage({ onNavigate }) {
             </div>
             <div className="hero-stat-mini">
               <strong style={{ color: 'var(--accent-text)' }}>{loading ? '—' : stats.activeCrews ?? 0}</strong>
-              <span>TMA Crews Ready</span>
+              <span>MC Crews Ready</span>
             </div>
           </div>
         </div>
@@ -107,7 +107,7 @@ export function LandingPage({ onNavigate }) {
         <div className="kpi-card">
           <div className="kpi-label">Coverage Area</div>
           <div className="kpi-value">{zones.length || 4}</div>
-          <div className="kpi-sub">GT Road, Bazaar, Model Town &amp; Mohallas</div>
+          <div className="kpi-sub">GT Road, Railway, Qasba &amp; Chiraghpura</div>
         </div>
       </div>
 

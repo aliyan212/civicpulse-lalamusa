@@ -3,12 +3,12 @@ import { LogIn, UserPlus, AlertTriangle, KeyRound } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.jsx';
 
 const DEMO_ACCOUNTS = [
-  { role: 'Municipal Admin', name: 'Sadia Chaudhry', email: 'admin@civicpulse.pk', pass: 'Admin@123', scope: 'Lalamusa Zones, Crews, Users & SLA Analytics' },
-  { role: 'Dispatch Officer', name: 'Bilal Gondal', email: 'dispatch@civicpulse.pk', pass: 'Dispatch@123', scope: 'Triage, Merge GT Road Duplicates & Dispatch Crews' },
-  { role: 'Field Technician', name: 'Tariq Mahmood', email: 'tech.roads@civicpulse.pk', pass: 'Tech@123', scope: 'CRW-ROAD-01 · Active In-Progress Sabzi Mandi Repair' },
-  { role: 'Field Technician', name: 'Usman Warraich', email: 'tech.elec@civicpulse.pk', pass: 'Tech@123', scope: 'CRW-ELEC-02 · Assigned Railway Road Streetlight Order' },
-  { role: 'Citizen', name: 'Ayesha Butt', email: 'ayesha@example.pk', pass: 'Citizen@123', scope: 'Has Fawara Chowk PENDING_CONFIRMATION ticket to verify' },
-  { role: 'Citizen', name: 'Hamza Cheema', email: 'hamza@example.pk', pass: 'Citizen@123', scope: 'Submitted GT Road duplicate + closed Mohalla Islamia report' },
+  { role: 'Municipal Admin', name: 'Sadia Chaudhry', email: 'admin@civicpulse.pk', pass: 'Admin@123', scope: 'MC Lalamusa Zones, Crews, Users & SLA Analytics' },
+  { role: 'Dispatch Officer', name: 'Bilal Gondal', email: 'dispatch@civicpulse.pk', pass: 'Dispatch@123', scope: 'Triage, Merge Kaira Chowk Duplicates & Dispatch Crews' },
+  { role: 'Field Technician', name: 'Tariq Mahmood', email: 'tech.roads@civicpulse.pk', pass: 'Tech@123', scope: 'CRW-ROAD-01 · In-Progress Gulberg Road Drain Repair' },
+  { role: 'Field Technician', name: 'Usman Warraich', email: 'tech.elec@civicpulse.pk', pass: 'Tech@123', scope: 'CRW-ELEC-02 · Assigned Railway Station Streetlight Order' },
+  { role: 'Citizen', name: 'Ayesha Butt', email: 'ayesha@example.pk', pass: 'Citizen@123', scope: 'Has Kaira Chowk PENDING_CONFIRMATION ticket to verify' },
+  { role: 'Citizen', name: 'Hamza Cheema', email: 'hamza@example.pk', pass: 'Citizen@123', scope: 'Submitted GT Road duplicate + closed Committee Mohalla report' },
 ];
 
 export function LoginPage({ onSuccess }) {
@@ -181,7 +181,7 @@ export function LoginPage({ onSuccess }) {
             </h2>
           </div>
           <p className="muted-text" style={{ margin: '0 0 0.9rem', fontSize: '0.86rem' }}>
-            Matches <strong>Appendix A</strong> of the Project Report. Click any Lalamusa TMA or Citizen account below to sign in with a live bcrypt-verified JWT session:
+            Matches <strong>Appendix A</strong> of the Project Report. Click any Municipal Committee Lalamusa or Citizen account below to sign in with a live bcrypt-verified JWT session:
           </p>
 
           <div style={{ display: 'grid', gap: '0.55rem' }}>

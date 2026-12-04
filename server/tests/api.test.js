@@ -88,18 +88,18 @@ test('3. Citizen registration + full incident CRUD + ownership enforcement', asy
   assert.equal(reg.status, 201);
   const newToken = reg.data.token;
 
-  // Create geo-tagged incident near CP-2026-0001 on GT Road Lalamusa
+  // Create geo-tagged incident near CP-2026-0001 at Kaira Chowk, GT Road, Lalamusa
   const created = await api('/api/incidents', {
     method: 'POST',
     token: newToken,
     body: {
-      title: 'Test pothole near Lalamusa Bus Stand',
+      title: 'Test pothole near Kaira Chowk Lalamusa',
       description: 'Large asphalt crack on GT Road service lane causing hazard.',
       category: 'POTHOLE',
       severity: 'HIGH',
-      latitude: 32.7040,
-      longitude: 73.9583,
-      addressLabel: 'GT Road Bus Stand, Lalamusa',
+      latitude: 32.7039,
+      longitude: 73.9516,
+      addressLabel: 'GT Road near Kaira Chowk, Lalamusa',
     },
   });
   assert.equal(created.status, 201);
@@ -211,11 +211,11 @@ test('5. Municipal Admin CRUD on Zones, Crews, Users & Analytics', async () => {
     method: 'POST',
     token: adminToken,
     body: {
-      zoneCode: 'ZN-KHAR',
-      name: 'Kharian Road Sector',
-      boundarySummary: 'Kharian Road Bypass to Chak Sikandar',
-      centerLat: 32.712,
-      centerLng: 73.945,
+      zoneCode: 'ZN-LAL',
+      name: 'Lalazar Colony & Dhama',
+      boundarySummary: 'Lalazar Colony, Dhama & Sardarpura, Lalamusa',
+      centerLat: 32.7018,
+      centerLng: 73.9475,
       slaHours: 36,
     },
   });

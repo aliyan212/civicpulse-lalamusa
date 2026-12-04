@@ -486,13 +486,13 @@ To enable immediate end-to-end evaluation of every role, RBAC boundary, duplicat
 | **Citizen** | Ayesha Butt | `ayesha@example.pk` | `Citizen@123` | Standard Reporter (3 seeded Lalamusa reports across statuses) |
 | **Citizen** | Hamza Cheema | `hamza@example.pk` | `Citizen@123` | Standard Reporter (3 seeded reports incl. GT Road duplicate pair) |
 
-### Seeded Operational Dataset Overview (Lalamusa, Pakistan · 32.7006° N, 73.9574° E)
+### Seeded Operational Dataset Overview (Lalamusa, Pakistan · 32.7016° N, 73.9536° E)
 
-- **4 District Zones:** `ZN-GT` (GT Road & Bus Stand Corridor, 24h SLA), `ZN-BAZ` (Main Bazaar & Railway Road, 36h SLA), `ZN-MOD` (Model Town & Gulshan Colony, 48h SLA), `ZN-MOH` (Mohalla Islamia & Gujrat Road, 48h SLA).
-- **4 Field Crews:** `CRW-ROAD-01` (GT Road Asphalt Repair Unit), `CRW-ELEC-02` (Lalamusa Streetlight & Signal Unit), `CRW-WTR-03` (TMA Water Supply & Main Crew), `CRW-GEN-04` (Storm Drain & Sanitation Unit).
-- **8 Realistic Seeded Incident Reports** spanning every lifecycle state across Lalamusa:
-  - 2 `SUBMITTED` reports located ~88 meters apart on GT Road near General Bus Stand (same `POTHOLE` category) — ready for immediate live testing of **Duplicate Detection & Merging (`UC-03`)**!
-  - 1 `TRIAGED` high-severity water leak on Tehsil Hospital Road, Model Town — ready for immediate **Crew Dispatch (`UC-04`)**.
-  - 1 `DISPATCHED` broken streetlight row on Railway Station Road & 1 `IN_PROGRESS` storm drain collapse near Sabzi Mandi, Gujrat Road — ready for **Field Technician Proof Upload (`UC-05`)**.
-  - 1 `PENDING_CONFIRMATION` repaired traffic signal at Fawara Chowk, Main Bazaar with pre-attached `BEFORE` & `AFTER` proof photos — ready for **Citizen Closure Confirmation or Reopen (`UC-06` / `UC-10`)**.
-  - 1 `CLOSED` verified curb valve repair in Mohalla Islamia with complete 5-step `StatusHistory` audit trail and 1 `MERGED` historical duplicate demonstrating consolidated tracking.
+- **4 Municipal Zones (Strictly Inside Lalamusa):** `ZN-GT` (GT Road & Kaira Chowk, 24h SLA), `ZN-RLY` (Railway Junction & Main Bazaar, 36h SLA), `ZN-QAS` (Mohalla Qasba & Eidgah Road, 36h SLA), `ZN-CHR` (Chiraghpura & Gulberg Road, 48h SLA).
+- **4 Field Crews (Municipal Committee Lalamusa):** `CRW-ROAD-01` (GT Road Asphalt Repair Unit), `CRW-ELEC-02` (Lalamusa Streetlight & Signal Unit), `CRW-WTR-03` (MC Lalamusa Water Supply Crew), `CRW-GEN-04` (Storm Drain & Sanitation Unit).
+- **8 Realistic Seeded Incident Reports** spanning every lifecycle state strictly within Lalamusa:
+  - 2 `SUBMITTED` reports located ~73 meters apart on GT Road near Kaira Chowk / Mohalla Rehmat Abad (same `POTHOLE` category) — ready for immediate live testing of **Duplicate Detection & Merging (`UC-03`)**!
+  - 1 `TRIAGED` high-severity water main leak on Eidgah Road, Mohalla Qasba — ready for immediate **Crew Dispatch (`UC-04`)**.
+  - 1 `DISPATCHED` broken streetlight row outside Lalamusa Junction Railway Station (`Railway Colony`) & 1 `IN_PROGRESS` storm drain collapse along Gulberg Road (`Mohalla Chiraghpura`) — ready for **Field Technician Proof Upload (`UC-05`)**.
+  - 1 `PENDING_CONFIRMATION` repaired traffic signal at Kaira Chowk (`GT Road`) with pre-attached `BEFORE` & `AFTER` proof photos — ready for **Citizen Closure Confirmation or Reopen (`UC-06` / `UC-10`)**.
+  - 1 `CLOSED` verified curb valve repair in Committee Mohalla (`Chiraghpura`) with complete 5-step `StatusHistory` audit trail and 1 `MERGED` historical duplicate demonstrating consolidated tracking.

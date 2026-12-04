@@ -60,7 +60,7 @@ function AppShell() {
       <footer className="site-footer">
         <div className="site-footer-inner">
           <span><strong>CivicPulse</strong> · Lalamusa Municipal Utility &amp; Road Hazard Dispatch Tracker</span>
-          <span>Tehsil Municipal Administration (TMA) Lalamusa · District Gujrat, Punjab</span>
+          <span>Municipal Committee (MC) Lalamusa · Punjab, Pakistan</span>
         </div>
       </footer>
     </>
