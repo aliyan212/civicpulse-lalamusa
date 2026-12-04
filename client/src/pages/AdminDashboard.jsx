@@ -421,10 +421,10 @@ export function AdminDashboard() {
                       </td>
                       <td data-label="Status">
                         <select
+                          className="inline-select"
                           aria-label={`Status for ${c.crewCode}`}
                           value={c.status}
                           onChange={(e) => handleCrewStatus(c.id, e.target.value)}
-                          style={{ padding: '0.3rem 0.5rem', borderRadius: 6, border: '1px solid #cbd5e1', fontSize: '0.8rem' }}
                         >
                           <option value="AVAILABLE">AVAILABLE</option>
                           <option value="DEPLOYED">DEPLOYED</option>
@@ -473,10 +473,10 @@ export function AdminDashboard() {
                     </th>
                     <td data-label="Role">
                       <select
+                        className="inline-select"
                         aria-label={`Role for ${u.email}`}
                         value={u.role}
                         onChange={(e) => handleUserUpdate(u.id, { role: e.target.value })}
-                        style={{ padding: '0.32rem 0.5rem', borderRadius: 6, border: '1px solid #cbd5e1', fontSize: '0.82rem' }}
                       >
                         <option value="CITIZEN">CITIZEN</option>
                         <option value="DISPATCH_OFFICER">DISPATCH_OFFICER</option>
@@ -487,12 +487,12 @@ export function AdminDashboard() {
                     <td data-label="Crew">
                       {u.role === 'FIELD_TECHNICIAN' ? (
                         <select
+                          className="inline-select"
                           aria-label={`Crew for ${u.email}`}
                           value={u.crewId || ''}
                           onChange={(e) =>
                             handleUserUpdate(u.id, { crewId: e.target.value ? Number(e.target.value) : null })
                           }
-                          style={{ padding: '0.32rem 0.5rem', borderRadius: 6, border: '1px solid #cbd5e1', fontSize: '0.82rem' }}
                         >
                           <option value="">Unassigned</option>
                           {crews.map((c) => (
@@ -500,7 +500,7 @@ export function AdminDashboard() {
                           ))}
                         </select>
                       ) : (
-                        <span style={{ color: '#94a3b8', fontSize: '0.82rem' }}>N/A</span>
+                        <span className="muted-text" style={{ fontSize: '0.82rem' }}>N/A</span>
                       )}
                     </td>
                     <td data-label="Status">

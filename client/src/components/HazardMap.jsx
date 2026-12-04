@@ -17,7 +17,8 @@ const STATUS_COLORS = {
 export function HazardMap({
   pins = [],
   zones = [],
-  height = 360,
+  height = null,
+  size = 'md',
   selectedCoords = null,
   onPickCoords = null,
   onSelectPin = null,
@@ -30,9 +31,10 @@ export function HazardMap({
   const pickMarkerRef = useRef(null);
 
   useEffect(() => {
-    if (!containerRef.current || mapRef.current) return;
+    const el = containerRef.current;
+    if (!el || mapRef.current) return;
 
-    const map = L.map(containerRef.current, {
+    const map = L.map(el, {
       center,
       zoom,
       scrollWheelZoom: false,
@@ -54,11 +56,16 @@ export function HazardMap({
       });
     }
 
-    // Ensure Leaflet recalculates size inside dialogs / flex layouts
-    const timer = setTimeout(() => map.invalidateSize(), 120);
+    const ro = new ResizeObserver(() => {
+      map.invalidateSize({ animate: false });
+    });
+    ro.observe(el);
+
+    const timer = setTimeout(() => map.invalidateSize({ animate: false }), 150);
 
     return () => {
       clearTimeout(timer);
+      ro.disconnect();
       map.remove();
       mapRef.current = null;
       layerRef.current = null;
@@ -73,35 +80,33 @@ export function HazardMap({
 
     layer.clearLayers();
 
-    // Draw subtle district zone overlays around Lalamusa neighborhoods
     for (const z of zones) {
       L.circle([z.centerLat, z.centerLng], {
         radius: 420,
-        color: '#0d7490',
+        color: '#0891b2',
         weight: 1.2,
         dashArray: '4,4',
-        fillColor: '#0d7490',
-        fillOpacity: 0.06,
+        fillColor: '#0891b2',
+        fillOpacity: 0.07,
       })
         .bindTooltip(`${z.zoneCode}: ${z.name} (SLA ${z.slaHours}h)`, { sticky: true })
         .addTo(layer);
     }
 
-    // Draw incident pins
     for (const pin of pins) {
       if (pin.latitude == null || pin.longitude == null) continue;
-      const color = STATUS_COLORS[pin.status] || '#0f2942';
+      const color = STATUS_COLORS[pin.status] || '#0c1f35';
       const marker = L.circleMarker([pin.latitude, pin.longitude], {
         radius: pin.severity === 'CRITICAL' ? 10 : 8,
         color: '#ffffff',
         weight: 2.5,
         fillColor: color,
-        fillOpacity: 0.92,
+        fillOpacity: 0.94,
       });
 
       const popupHtml = `
-        <div style="font-family:Inter,sans-serif;min-width:185px;">
-          <div style="font-family:monospace;font-size:11px;font-weight:700;color:#0f2942;">${pin.trackingCode || ''}</div>
+        <div style="font-family:Inter,sans-serif;min-width:180px;color:#0f172a;">
+          <div style="font-family:monospace;font-size:11px;font-weight:700;color:#0c1f35;">${pin.trackingCode || ''}</div>
           <div style="font-weight:700;font-size:13px;margin:2px 0;">${pin.title || ''}</div>
           <div style="font-size:11px;color:#475569;">${pin.addressLabel || ''}</div>
           <div style="margin-top:5px;font-size:11px;font-weight:700;color:${color};">
@@ -117,7 +122,6 @@ export function HazardMap({
     }
   }, [pins, zones, onSelectPin]);
 
-  // Draw selected coordinates pin in picker mode
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
@@ -128,7 +132,7 @@ export function HazardMap({
     if (selectedCoords && selectedCoords.latitude != null && selectedCoords.longitude != null) {
       pickMarkerRef.current = L.circleMarker([selectedCoords.latitude, selectedCoords.longitude], {
         radius: 10,
-        color: '#0f2942',
+        color: '#0c1f35',
         weight: 3,
         fillColor: '#06b6d4',
         fillOpacity: 0.95,
@@ -139,12 +143,14 @@ export function HazardMap({
     }
   }, [selectedCoords]);
 
+  const sizeClass = height ? '' : `map-responsive-${size}`;
+
   return (
     <div
       ref={containerRef}
-      className="map-box"
-      style={{ height: `${height}px` }}
-      aria-label={onPickCoords ? 'Interactive map — click to pin hazard location' : 'Live civic hazard map'}
+      className={`map-box ${sizeClass}`}
+      style={height ? { height: `${height}px` } : undefined}
+      aria-label={onPickCoords ? 'Interactive Lalamusa map — click to pin hazard location' : 'Live Lalamusa civic hazard map'}
     />
   );
 }

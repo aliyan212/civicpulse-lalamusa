@@ -52,7 +52,7 @@ export function CitizenDashboard() {
           <h1>Citizen Hazard Portal</h1>
           <p>Submit geo-tagged utility &amp; road hazard reports, inspect field repair proof, and verify closures.</p>
         </div>
-        <div style={{ display: 'flex', gap: '0.6rem' }}>
+        <div className="header-actions">
           <button type="button" className="btn btn-secondary" onClick={loadData}>
             <RefreshCw size={15} /> Refresh
           </button>
@@ -122,16 +122,16 @@ export function CitizenDashboard() {
           <h2 className="card-title">
             <MapPin size={17} /> Hazard Locations Map
           </h2>
-          <span style={{ fontSize: '0.8rem', color: '#64748b' }}>Click any marker to inspect details &amp; proofs</span>
+          <span className="muted-text" style={{ fontSize: '0.8rem' }}>Click any marker to inspect details &amp; proofs</span>
         </div>
-        <HazardMap pins={incidents} zones={zones} height={290} onSelectPin={(p) => setDetailId(p.id)} />
+        <HazardMap pins={incidents} zones={zones} size="md" onSelectPin={(p) => setDetailId(p.id)} />
       </div>
 
       {/* Filter & Reports Table */}
       <div className="card">
         <div className="card-header">
           <h2 className="card-title">Hazard Reports</h2>
-          <div className="filter-bar" style={{ marginBottom: 0 }}>
+          <div className="filter-bar-inline">
             <button
               type="button"
               className={`btn btn-sm ${scopeMine ? 'btn-navy' : 'btn-secondary'}`}

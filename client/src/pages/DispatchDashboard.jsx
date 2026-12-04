@@ -48,7 +48,7 @@ export function DispatchDashboard() {
           <h1>Dispatch Control Center</h1>
           <p>Triage incoming hazards, merge spatial duplicates within 250m, and route available municipal crews.</p>
         </div>
-        <div style={{ display: 'flex', gap: '0.6rem' }}>
+        <div className="header-actions">
           <button type="button" className="btn btn-secondary" onClick={loadAll}>
             <RefreshCw size={15} /> Refresh
           </button>
@@ -100,11 +100,11 @@ export function DispatchDashboard() {
           <h2 className="card-title">
             <MapPin size={17} /> Live Dispatch Operations Map
           </h2>
-          <span style={{ fontSize: '0.8rem', color: '#64748b' }}>
-            Tip: Click CP-2026-0001 or CP-2026-0002 to test 250m Duplicate Merging
+          <span className="muted-text" style={{ fontSize: '0.8rem' }}>
+            Tip: Click CP-2026-0001 or CP-2026-0002 to test 250 m Duplicate Merging
           </span>
         </div>
-        <HazardMap pins={incidents} zones={zones} height={300} onSelectPin={(p) => setDetailId(p.id)} />
+        <HazardMap pins={incidents} zones={zones} size="md" onSelectPin={(p) => setDetailId(p.id)} />
       </div>
 
       {/* Incident Queue */}
@@ -121,7 +121,6 @@ export function DispatchDashboard() {
             placeholder="Search tracking code, title, address..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            style={{ minWidth: 240, flex: '1 1 220px' }}
           />
           <select aria-label="Status" value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)}>
             <option value="ALL">All Statuses</option>

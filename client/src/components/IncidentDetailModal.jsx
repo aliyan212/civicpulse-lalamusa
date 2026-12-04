@@ -200,7 +200,13 @@ export function IncidentDetailModal({ incidentId, open, onClose, crews = [], onU
       title={inc ? `${inc.trackingCode} — ${inc.title}` : 'Incident Details'}
       maxWidth={920}
     >
-      {loading && <p>Loading incident workbench...</p>}
+      {loading && (
+        <div style={{ display: 'grid', gap: '0.75rem' }} aria-busy="true">
+          <div className="skeleton" style={{ height: 46 }} />
+          <div className="skeleton" style={{ height: 180 }} />
+          <div className="skeleton" style={{ height: 90 }} />
+        </div>
+      )}
       {error && (
         <div className="alert alert-error" role="alert">
           <AlertTriangle size={17} />
@@ -215,7 +221,34 @@ export function IncidentDetailModal({ incidentId, open, onClose, crews = [], onU
       )}
 
       {inc && (
-        <div style={{ display: 'grid', gap: '1.15rem' }}>
+        <div style={{ display: 'grid', gap: '1.1rem' }}>
+          {/* Visual 6-Step Multi-Stage Lifecycle Stepper */}
+          {!['MERGED', 'REJECTED'].includes(inc.status) && (() => {
+            const steps = [
+              { key: 'SUBMITTED', label: 'Submitted' },
+              { key: 'TRIAGED', label: 'Triaged' },
+              { key: 'DISPATCHED', label: 'Dispatched' },
+              { key: 'IN_PROGRESS', label: 'In Repair' },
+              { key: 'PENDING_CONFIRMATION', label: 'Proof Ready' },
+              { key: 'CLOSED', label: 'Closed' },
+            ];
+            const effectiveStatus = inc.status === 'REOPENED' ? 'TRIAGED' : inc.status;
+            const currentIdx = Math.max(0, steps.findIndex((s) => s.key === effectiveStatus));
+            return (
+              <div className="stepper" aria-label="Incident lifecycle progress">
+                {steps.map((s, idx) => {
+                  const state = idx < currentIdx ? 'done' : idx === currentIdx ? 'current' : '';
+                  return (
+                    <div key={s.key} className={`step-node ${state}`}>
+                      <span className="step-dot">{idx < currentIdx ? '✓' : idx + 1}</span>
+                      <span>{s.label}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            );
+          })()}
+
           {/* Summary Badges & Owner Controls */}
           <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.6rem', alignItems: 'center' }}>
             <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
@@ -256,33 +289,33 @@ export function IncidentDetailModal({ incidentId, open, onClose, crews = [], onU
 
           {/* Core Description + Map */}
           <div className="grid-2">
-            <div className="card" style={{ padding: '1rem' }}>
+            <div className="surface-subtle">
               <h3 className="card-title" style={{ marginBottom: '0.5rem' }}>Hazard Details</h3>
-              <p style={{ margin: '0 0 0.7rem', color: '#334155', fontSize: '0.9rem' }}>{inc.description}</p>
-              <div style={{ fontSize: '0.82rem', color: '#475569', display: 'grid', gap: '0.28rem' }}>
-                <div><strong>Location:</strong> {inc.addressLabel}</div>
-                <div><strong>Coordinates:</strong> <span className="mono-code">{inc.latitude.toFixed(5)}, {inc.longitude.toFixed(5)}</span></div>
-                <div><strong>Reported By:</strong> {inc.reporterName} ({formatDateTime(inc.createdAt)})</div>
+              <p style={{ margin: '0 0 0.7rem', color: 'var(--text-secondary)', fontSize: '0.9rem' }}>{inc.description}</p>
+              <div className="muted-text" style={{ fontSize: '0.82rem', display: 'grid', gap: '0.3rem' }}>
+                <div><strong className="heading-text">Location:</strong> {inc.addressLabel}</div>
+                <div><strong className="heading-text">Coordinates:</strong> <span className="mono-code">{inc.latitude.toFixed(5)}, {inc.longitude.toFixed(5)}</span></div>
+                <div><strong className="heading-text">Reported By:</strong> {inc.reporterName} ({formatDateTime(inc.createdAt)})</div>
                 {inc.citizenFeedback && (
-                  <div style={{ marginTop: '0.4rem', padding: '0.5rem', background: '#ecfdf5', borderRadius: 6, color: '#065f46' }}>
-                    <strong>Citizen Feedback:</strong> {inc.citizenFeedback}
+                  <div className="alert alert-success" style={{ margin: '0.45rem 0 0', padding: '0.55rem 0.75rem' }}>
+                    <span><strong>Citizen Feedback:</strong> {inc.citizenFeedback}</span>
                   </div>
                 )}
               </div>
               {inc.initialPhotoUrl && (
                 <div style={{ marginTop: '0.75rem' }}>
-                  <div style={{ fontSize: '0.76rem', fontWeight: 700, color: '#64748b', marginBottom: 4 }}>INITIAL CITIZEN PHOTO</div>
+                  <div className="muted-text" style={{ fontSize: '0.74rem', fontWeight: 700, marginBottom: 4 }}>INITIAL CITIZEN PHOTO</div>
                   <img
                     src={inc.initialPhotoUrl}
                     alt="Initial hazard report"
-                    style={{ width: '100%', maxHeight: 165, objectFit: 'cover', borderRadius: 8, border: '1px solid #e2e8f0' }}
+                    style={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'cover', borderRadius: 8, border: '1px solid var(--border-color)' }}
                   />
                 </div>
               )}
             </div>
 
             <div>
-              <HazardMap pins={[inc]} height={250} center={[inc.latitude, inc.longitude]} zoom={15} />
+              <HazardMap pins={[inc]} size="sm" center={[inc.latitude, inc.longitude]} zoom={15} />
             </div>
           </div>
 
@@ -476,8 +509,8 @@ export function IncidentDetailModal({ incidentId, open, onClose, crews = [], onU
                         </span>
                         <span style={{ fontSize: '0.72rem', color: '#64748b' }}>{formatDateTime(p.capturedAt)}</span>
                       </div>
-                      <div style={{ color: '#1e293b', fontWeight: 500 }}>{p.caption || 'Field photo proof'}</div>
-                      <div style={{ fontSize: '0.74rem', color: '#64748b', marginTop: 2 }}>
+                      <div style={{ color: 'var(--text-primary)', fontWeight: 500 }}>{p.caption || 'Field photo proof'}</div>
+                      <div className="muted-text" style={{ fontSize: '0.74rem', marginTop: 2 }}>
                         By {p.uploadedByName} · {p.orderCode}
                       </div>
                     </div>
@@ -512,7 +545,7 @@ export function IncidentDetailModal({ incidentId, open, onClose, crews = [], onU
                     </span>
                   </div>
                   {h.remarks && (
-                    <div style={{ fontSize: '0.85rem', color: '#334155', marginTop: '0.25rem' }}>{h.remarks}</div>
+                    <div style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginTop: '0.25rem' }}>{h.remarks}</div>
                   )}
                 </li>
               ))}

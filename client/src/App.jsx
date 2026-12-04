@@ -57,6 +57,12 @@ function AppShell() {
     <>
       <Navbar activePage={page} onNavigate={setPage} />
       <main>{renderPage()}</main>
+      <footer className="site-footer">
+        <div className="site-footer-inner">
+          <span><strong>CivicPulse</strong> · Lalamusa Municipal Utility &amp; Road Hazard Dispatch Tracker</span>
+          <span>Tehsil Municipal Administration (TMA) Lalamusa · District Gujrat, Punjab</span>
+        </div>
+      </footer>
     </>
   );
 }
