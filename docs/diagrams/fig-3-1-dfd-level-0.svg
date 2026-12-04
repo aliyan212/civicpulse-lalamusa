@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 770" width="1100" height="770" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1100" height="770" fill="#FFFFFF" rx="8"/>
+<text x="550.0" y="25" text-anchor="middle" class="title">Figure 3.1 — CivicPulse Data Flow Diagram (DFD Level 0)</text>
+<text x="550.0" y="43" text-anchor="middle" class="subtitle">Decomposition into 6 Core Functional Processes and 7 Numbered Data Stores (Balanced with Context Diagram)</text>
+<g class="box-shadow">
+<rect x="22" y="86" width="146" height="52" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="95.0" y="112.0" text-anchor="middle" dominant-baseline="central" class="label">Citizen</text>
+</g>
+<g class="box-shadow">
+<rect x="22" y="272" width="146" height="52" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="95.0" y="298.0" text-anchor="middle" dominant-baseline="central" class="label">Dispatch Officer</text>
+</g>
+<g class="box-shadow">
+<rect x="22" y="448" width="146" height="52" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="95.0" y="474.0" text-anchor="middle" dominant-baseline="central" class="label">Field Technician</text>
+</g>
+<g class="box-shadow">
+<rect x="22" y="622" width="146" height="52" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="95.0" y="648.0" text-anchor="middle" dominant-baseline="central" class="label">Municipal Admin</text>
+</g>
+<g class="box-shadow">
+<rect x="900" y="350" width="178" height="56" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+<text x="989.0" y="371.0" text-anchor="middle" dominant-baseline="central" class="label">Notification &amp;</text>
+<text x="989.0" y="388.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Map Service</text>
+</g>
+<g class="box-shadow">
+<rect x="270" y="78" width="215" height="76" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 270 100 L 485 100" stroke="#0D7490" stroke-width="1.3"/>
+<text x="377.5" y="89.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">1.0</text>
+<text x="377.5" y="120.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Identity &amp; Access</text>
+<text x="377.5" y="133.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Management (JWT/RBAC)</text>
+</g>
+<g class="box-shadow">
+<rect x="585" y="78" width="225" height="76" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 585 100 L 810 100" stroke="#0D7490" stroke-width="1.3"/>
+<text x="697.5" y="89.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">2.0</text>
+<text x="697.5" y="120.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Incident Reporting &amp;</text>
+<text x="697.5" y="133.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Geo-Triage Intake</text>
+</g>
+<g class="box-shadow">
+<rect x="270" y="260" width="215" height="78" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 270 282 L 485 282" stroke="#0D7490" stroke-width="1.3"/>
+<text x="377.5" y="271.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">3.0</text>
+<text x="377.5" y="303.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Duplicate Merging &amp;</text>
+<text x="377.5" y="316.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Dispatch Routing</text>
+</g>
+<g class="box-shadow">
+<rect x="585" y="260" width="225" height="78" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 585 282 L 810 282" stroke="#0D7490" stroke-width="1.3"/>
+<text x="697.5" y="271.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">4.0</text>
+<text x="697.5" y="303.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Field Execution &amp;</text>
+<text x="697.5" y="316.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Proof Verification</text>
+</g>
+<g class="box-shadow">
+<rect x="270" y="442" width="215" height="78" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 270 464 L 485 464" stroke="#0D7490" stroke-width="1.3"/>
+<text x="377.5" y="453.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">5.0</text>
+<text x="377.5" y="485.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Citizen Closure &amp;</text>
+<text x="377.5" y="498.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Audit Tracking</text>
+</g>
+<g class="box-shadow">
+<rect x="585" y="442" width="225" height="78" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 585 464 L 810 464" stroke="#0D7490" stroke-width="1.3"/>
+<text x="697.5" y="453.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">6.0</text>
+<text x="697.5" y="485.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Zone, Crew &amp; SLA</text>
+<text x="697.5" y="498.5" text-anchor="middle" dominant-baseline="central" class="label-sm">Analytics Admin</text>
+</g>
+<g>
+<rect x="235" y="574" width="145" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 380 574 L 235 574 L 235 608 L 380 608" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="269" y1="574" x2="269" y2="608" stroke="#B45309" stroke-width="1.4"/>
+<text x="252.0" y="591.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D1</text>
+<text x="277" y="591.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">Users</text>
+</g>
+<g>
+<rect x="400" y="574" width="165" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 565 574 L 400 574 L 400 608 L 565 608" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="434" y1="574" x2="434" y2="608" stroke="#B45309" stroke-width="1.4"/>
+<text x="417.0" y="591.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D2</text>
+<text x="442" y="591.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">DistrictZones</text>
+</g>
+<g>
+<rect x="585" y="574" width="175" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 760 574 L 585 574 L 585 608 L 760 608" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="619" y1="574" x2="619" y2="608" stroke="#B45309" stroke-width="1.4"/>
+<text x="602.0" y="591.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D3</text>
+<text x="627" y="591.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">IncidentReports</text>
+</g>
+<g>
+<rect x="780" y="574" width="165" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 945 574 L 780 574 L 780 608 L 945 608" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="814" y1="574" x2="814" y2="608" stroke="#B45309" stroke-width="1.4"/>
+<text x="797.0" y="591.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D4</text>
+<text x="822" y="591.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">DispatchOrders</text>
+</g>
+<g>
+<rect x="305" y="634" width="160" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 465 634 L 305 634 L 305 668 L 465 668" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="339" y1="634" x2="339" y2="668" stroke="#B45309" stroke-width="1.4"/>
+<text x="322.0" y="651.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D5</text>
+<text x="347" y="651.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">FieldCrews</text>
+</g>
+<g>
+<rect x="490" y="634" width="185" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 675 634 L 490 634 L 490 668 L 675 668" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="524" y1="634" x2="524" y2="668" stroke="#B45309" stroke-width="1.4"/>
+<text x="507.0" y="651.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D6</text>
+<text x="532" y="651.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">ResolutionProofs</text>
+</g>
+<g>
+<rect x="700" y="634" width="175" height="34" fill="#FFFBEB" stroke="none"/>
+<path d="M 875 634 L 700 634 L 700 668 L 875 668" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="734" y1="634" x2="734" y2="668" stroke="#B45309" stroke-width="1.4"/>
+<text x="717.0" y="651.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D7</text>
+<text x="742" y="651.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">StatusHistory</text>
+</g>
+<path d="M 168 100 L 270 100" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="181.2" y="77.0" width="73.6" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="218.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Credentials</text>
+<path d="M 270 124 L 168 124" class="edge" marker-end="url(#arrow)"/>
+<rect x="181.2" y="129.0" width="73.6" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="218.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="label-xs">JWT Session</text>
+<path d="M 108 86 L 108 60 L 697 60 L 697 78" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="418.4" y="51.0" width="163.2" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="500.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Hazard Report + GPS + Photo</text>
+<path d="M 55 138 L 55 196 L 12 196 L 12 528 L 222 528 L 222 492 L 270 492" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="61.2" y="519.0" width="101.6" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="112.0" y="528.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Closure / Reopen</text>
+<path d="M 168 286 L 270 286" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="172.8" y="263.0" width="90.4" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="218.0" y="272.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Merge/Dispatch</text>
+<path d="M 270 310 L 168 310" class="edge" marker-end="url(#arrow)"/>
+<rect x="172.8" y="315.0" width="90.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="218.0" y="324.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Queue &amp; Alerts</text>
+<path d="M 168 468 L 210 468 L 210 384 L 550 384 L 550 314 L 585 314" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="333.8" y="375.0" width="202.4" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="435.0" y="384.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Repair Status &amp; Before/After Proof</text>
+<path d="M 168 648 L 204 648 L 204 548 L 697 548 L 697 520" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="341.4" y="539.0" width="247.2" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="465.0" y="548.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Zone/Crew Config, User Roles &amp; KPI Queries</text>
+<path d="M 485 116 L 585 116" class="edge" marker-end="url(#arrow)"/>
+<rect x="492.6" y="93.0" width="84.8" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="535.0" y="102.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Verified Role</text>
+<path d="M 640 154 L 640 206 L 377 206 L 377 260" class="edge" marker-end="url(#arrow)"/>
+<rect x="406.0" y="197.0" width="208.0" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="510.0" y="206.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Geo-Tagged Report &amp; Candidate Dupes</text>
+<path d="M 485 299 L 585 299" class="edge" marker-end="url(#arrow)"/>
+<rect x="489.8" y="276.0" width="90.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="535.0" y="285.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Dispatch Order</text>
+<path d="M 660 338 L 660 412 L 377 412 L 377 442" class="edge" marker-end="url(#arrow)"/>
+<rect x="420.8" y="403.0" width="202.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="522.0" y="412.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Proof Submitted / Ready for Review</text>
+<path d="M 310 442 L 310 338" class="edge-dashed" marker-end="url(#arrow)"/>
+<rect x="262.0" y="353.0" width="96.0" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="310.0" y="362.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Reopened Ticket</text>
+<path d="M 810 116 L 989 116 L 989 350" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="885.6" y="176.0" width="112.8" height="18" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="942.0" y="185.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Geo Lookup &amp; Tiles</text>
+<path d="M 810 299 L 930 299 L 930 350" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="837.6" y="273.0" width="84.8" height="18" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="880.0" y="282.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Closure Alert</text>
+<path d="M 810 480 L 989 480 L 989 406" class="edge" marker-end="url(#arrow)"/>
+<rect x="880.8" y="471.0" width="90.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="926.0" y="480.0" text-anchor="middle" dominant-baseline="central" class="label-xs">SLA Escalation</text>
+<line x1="305" y1="520" x2="305" y2="574" class="edge-dashed" marker-end="url(#arrow)"/>
+<line x1="470" y1="520" x2="470" y2="574" class="edge-dashed" marker-end="url(#arrow)"/>
+<line x1="650" y1="520" x2="650" y2="574" class="edge-dashed" marker-end="url(#arrow)"/>
+<line x1="775" y1="520" x2="835" y2="574" class="edge-dashed" marker-end="url(#arrow)"/>
+<rect x="275.2" y="691.0" width="549.6" height="18" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="0.9"/>
+<text x="550.0" y="700.0" text-anchor="middle" dominant-baseline="central" class="label-xs">R/W Access: 1.0→D1 | 2.0→D2,D3,D7 | 3.0→D3,D4,D5,D7 | 4.0→D3,D4,D6,D7 | 5.0→D3,D6,D7 | 6.0→D1–D7</text>
+<text x="550" y="735" text-anchor="middle" class="subtitle">Data Store Mapping: D1–D7 correspond 1-to-1 with the 7 core relational tables in Chapter 7 (ER Diagram).</text>
+</svg>

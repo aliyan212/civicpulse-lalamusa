@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 870" width="1140" height="870" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1140" height="870" fill="#FFFFFF" rx="8"/>
+<text x="570.0" y="25" text-anchor="middle" class="title">Figure 5.1 — CivicPulse UML Class Diagram</text>
+<text x="570.0" y="43" text-anchor="middle" class="subtitle">7 Core Domain Models + Role Generalization Hierarchy (Mapped 1-to-1 to Database Tables)</text>
+<g class="box-shadow">
+<rect x="40" y="66" width="265" height="174" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 40 71 Q 40 66 45 66 L 300 66 Q 305 66 305 71 L 305 104 L 40 104 Z" fill="#0F2942"/>
+<text x="172.5" y="78" text-anchor="middle" dominant-baseline="central" style="font-family:'Inter', 'Helvetica Neue', Arial, sans-serif;font-size:8.8px;font-style:italic;fill:#BAE6FD;">&lt;&lt;abstract / STI base&gt;&gt;</text>
+<text x="172.5" y="92" text-anchor="middle" dominant-baseline="central" class="label-white">User</text>
+<text x="48" y="115" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="48" y="129" dominant-baseline="central" class="mono-sm">- fullName: string</text>
+<text x="48" y="143" dominant-baseline="central" class="mono-sm">- email: string</text>
+<text x="48" y="157" dominant-baseline="central" class="mono-sm">- passwordHash: string</text>
+<text x="48" y="171" dominant-baseline="central" class="mono-sm">- role: UserRole</text>
+<text x="48" y="185" dominant-baseline="central" class="mono-sm">- isActive: boolean</text>
+<line x1="40" y1="200" x2="305" y2="200" stroke="#94A3B8" stroke-width="1"/>
+<text x="48" y="211" dominant-baseline="central" class="mono-sm">+ authenticate(pw: string): boolean</text>
+<text x="48" y="225" dominant-baseline="central" class="mono-sm">+ generateJwt(): string</text>
+</g>
+<g class="box-shadow">
+<rect x="365" y="66" width="175" height="94" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 365 71 Q 365 66 370 66 L 535 66 Q 540 66 540 71 L 540 94 L 365 94 Z" fill="#0D7490"/>
+<text x="452.5" y="80.0" text-anchor="middle" dominant-baseline="central" class="label-white">Citizen</text>
+<text x="373" y="105" dominant-baseline="central" class="mono-sm">- phone: string</text>
+<line x1="365" y1="120" x2="540" y2="120" stroke="#94A3B8" stroke-width="1"/>
+<text x="373" y="131" dominant-baseline="central" class="mono-sm">+ submitReport(): Report</text>
+<text x="373" y="145" dominant-baseline="central" class="mono-sm">+ confirmClosure(): void</text>
+</g>
+<g class="box-shadow">
+<rect x="555" y="66" width="185" height="94" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 555 71 Q 555 66 560 66 L 735 66 Q 740 66 740 71 L 740 94 L 555 94 Z" fill="#0D7490"/>
+<text x="647.5" y="80.0" text-anchor="middle" dominant-baseline="central" class="label-white">DispatchOfficer</text>
+<text x="563" y="105" dominant-baseline="central" class="mono-sm">- shiftCode: string</text>
+<line x1="555" y1="120" x2="740" y2="120" stroke="#94A3B8" stroke-width="1"/>
+<text x="563" y="131" dominant-baseline="central" class="mono-sm">+ mergeDuplicates(): void</text>
+<text x="563" y="145" dominant-baseline="central" class="mono-sm">+ assignCrew(): Order</text>
+</g>
+<g class="box-shadow">
+<rect x="755" y="66" width="175" height="94" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 755 71 Q 755 66 760 66 L 925 66 Q 930 66 930 71 L 930 94 L 755 94 Z" fill="#0D7490"/>
+<text x="842.5" y="80.0" text-anchor="middle" dominant-baseline="central" class="label-white">FieldTechnician</text>
+<text x="763" y="105" dominant-baseline="central" class="mono-sm">- crewId: int</text>
+<line x1="755" y1="120" x2="930" y2="120" stroke="#94A3B8" stroke-width="1"/>
+<text x="763" y="131" dominant-baseline="central" class="mono-sm">+ acceptOrder(): void</text>
+<text x="763" y="145" dominant-baseline="central" class="mono-sm">+ uploadProof(): Proof</text>
+</g>
+<g class="box-shadow">
+<rect x="945" y="66" width="170" height="94" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 945 71 Q 945 66 950 66 L 1110 66 Q 1115 66 1115 71 L 1115 94 L 945 94 Z" fill="#0D7490"/>
+<text x="1030.0" y="80.0" text-anchor="middle" dominant-baseline="central" class="label-white">MunicipalAdmin</text>
+<text x="953" y="105" dominant-baseline="central" class="mono-sm">- level: string</text>
+<line x1="945" y1="120" x2="1115" y2="120" stroke="#94A3B8" stroke-width="1"/>
+<text x="953" y="131" dominant-baseline="central" class="mono-sm">+ manageZones(): void</text>
+<text x="953" y="145" dominant-baseline="central" class="mono-sm">+ viewAnalytics(): KPI</text>
+</g>
+<path d="M 452 162 L 452 184 L 1030 184 L 1030 162" class="edge"/>
+<line x1="647" y1="162" x2="647" y2="184" class="edge"/>
+<line x1="842" y1="162" x2="842" y2="184" class="edge"/>
+<path d="M 452 184 L 330 184 L 330 135 L 305 135" class="edge" marker-end="url(#arrow-hollow-tri)"/>
+<text x="530" y="198" text-anchor="middle" class="label-xs" fill="#0F2942">Generalization (STI via users.role)</text>
+<g class="box-shadow">
+<rect x="40" y="275" width="250" height="164" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 40 280 Q 40 275 45 275 L 285 275 Q 290 275 290 280 L 290 303 L 40 303 Z" fill="#0F2942"/>
+<text x="165.0" y="289.0" text-anchor="middle" dominant-baseline="central" class="label-white">DistrictZone</text>
+<text x="48" y="314" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="48" y="328" dominant-baseline="central" class="mono-sm">- zoneCode: string</text>
+<text x="48" y="342" dominant-baseline="central" class="mono-sm">- name: string</text>
+<text x="48" y="356" dominant-baseline="central" class="mono-sm">- centerLat: decimal</text>
+<text x="48" y="370" dominant-baseline="central" class="mono-sm">- centerLng: decimal</text>
+<text x="48" y="384" dominant-baseline="central" class="mono-sm">- slaHours: int</text>
+<line x1="40" y1="399" x2="290" y2="399" stroke="#94A3B8" stroke-width="1"/>
+<text x="48" y="410" dominant-baseline="central" class="mono-sm">+ getActiveIncidents(): List</text>
+<text x="48" y="424" dominant-baseline="central" class="mono-sm">+ calcSlaCompliance(): float</text>
+</g>
+<g class="box-shadow">
+<rect x="380" y="240" width="295" height="262" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 380 245 Q 380 240 385 240 L 670 240 Q 675 240 675 245 L 675 268 L 380 268 Z" fill="#0F2942"/>
+<text x="527.5" y="254.0" text-anchor="middle" dominant-baseline="central" class="label-white">IncidentReport</text>
+<text x="388" y="279" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="388" y="293" dominant-baseline="central" class="mono-sm">- trackingCode: string</text>
+<text x="388" y="307" dominant-baseline="central" class="mono-sm">- reporterId: int</text>
+<text x="388" y="321" dominant-baseline="central" class="mono-sm">- zoneId: int</text>
+<text x="388" y="335" dominant-baseline="central" class="mono-sm">- mergedIntoId: int?</text>
+<text x="388" y="349" dominant-baseline="central" class="mono-sm">- title: string</text>
+<text x="388" y="363" dominant-baseline="central" class="mono-sm">- category: HazardCategory</text>
+<text x="388" y="377" dominant-baseline="central" class="mono-sm">- severity: SeverityLevel</text>
+<text x="388" y="391" dominant-baseline="central" class="mono-sm">- status: IncidentStatus</text>
+<text x="388" y="405" dominant-baseline="central" class="mono-sm">- latitude: decimal</text>
+<text x="388" y="419" dominant-baseline="central" class="mono-sm">- longitude: decimal</text>
+<text x="388" y="433" dominant-baseline="central" class="mono-sm">- duplicateCount: int</text>
+<line x1="380" y1="448" x2="675" y2="448" stroke="#94A3B8" stroke-width="1"/>
+<text x="388" y="459" dominant-baseline="central" class="mono-sm">+ findNearbyDuplicates(): List</text>
+<text x="388" y="473" dominant-baseline="central" class="mono-sm">+ mergeInto(masterId: int): boolean</text>
+<text x="388" y="487" dominant-baseline="central" class="mono-sm">+ transitionStatus(to: Status): void</text>
+</g>
+<g class="box-shadow">
+<rect x="775" y="260" width="320" height="220" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 775 265 Q 775 260 780 260 L 1090 260 Q 1095 260 1095 265 L 1095 288 L 775 288 Z" fill="#0F2942"/>
+<text x="935.0" y="274.0" text-anchor="middle" dominant-baseline="central" class="label-white">DispatchOrder</text>
+<text x="783" y="299" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="783" y="313" dominant-baseline="central" class="mono-sm">- orderCode: string</text>
+<text x="783" y="327" dominant-baseline="central" class="mono-sm">- incidentId: int</text>
+<text x="783" y="341" dominant-baseline="central" class="mono-sm">- dispatcherId: int</text>
+<text x="783" y="355" dominant-baseline="central" class="mono-sm">- crewId: int</text>
+<text x="783" y="369" dominant-baseline="central" class="mono-sm">- priority: PriorityLevel</text>
+<text x="783" y="383" dominant-baseline="central" class="mono-sm">- status: OrderStatus</text>
+<text x="783" y="397" dominant-baseline="central" class="mono-sm">- startedAt: datetime?</text>
+<text x="783" y="411" dominant-baseline="central" class="mono-sm">- completedAt: datetime?</text>
+<line x1="775" y1="426" x2="1095" y2="426" stroke="#94A3B8" stroke-width="1"/>
+<text x="783" y="437" dominant-baseline="central" class="mono-sm">+ acceptByCrew(techId: int): boolean</text>
+<text x="783" y="451" dominant-baseline="central" class="mono-sm">+ completeOrder(): boolean</text>
+<text x="783" y="465" dominant-baseline="central" class="mono-sm">+ cancelOrder(reason: string): void</text>
+</g>
+<g class="box-shadow">
+<rect x="40" y="610" width="290" height="164" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 40 615 Q 40 610 45 610 L 325 610 Q 330 610 330 615 L 330 638 L 40 638 Z" fill="#0F2942"/>
+<text x="185.0" y="624.0" text-anchor="middle" dominant-baseline="central" class="label-white">StatusHistory</text>
+<text x="48" y="649" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="48" y="663" dominant-baseline="central" class="mono-sm">- incidentId: int</text>
+<text x="48" y="677" dominant-baseline="central" class="mono-sm">- changedById: int</text>
+<text x="48" y="691" dominant-baseline="central" class="mono-sm">- fromStatus: string?</text>
+<text x="48" y="705" dominant-baseline="central" class="mono-sm">- toStatus: string</text>
+<text x="48" y="719" dominant-baseline="central" class="mono-sm">- remarks: string</text>
+<text x="48" y="733" dominant-baseline="central" class="mono-sm">- changedAt: datetime</text>
+<line x1="40" y1="748" x2="330" y2="748" stroke="#94A3B8" stroke-width="1"/>
+<text x="48" y="759" dominant-baseline="central" class="mono-sm">+ recordEntry(incId: int): void</text>
+</g>
+<g class="box-shadow">
+<rect x="405" y="615" width="285" height="178" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 405 620 Q 405 615 410 615 L 685 615 Q 690 615 690 620 L 690 643 L 405 643 Z" fill="#0F2942"/>
+<text x="547.5" y="629.0" text-anchor="middle" dominant-baseline="central" class="label-white">FieldCrew</text>
+<text x="413" y="654" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="413" y="668" dominant-baseline="central" class="mono-sm">- crewCode: string</text>
+<text x="413" y="682" dominant-baseline="central" class="mono-sm">- name: string</text>
+<text x="413" y="696" dominant-baseline="central" class="mono-sm">- specialty: CrewSpecialty</text>
+<text x="413" y="710" dominant-baseline="central" class="mono-sm">- zoneId: int</text>
+<text x="413" y="724" dominant-baseline="central" class="mono-sm">- status: CrewStatus</text>
+<text x="413" y="738" dominant-baseline="central" class="mono-sm">- maxActiveOrders: int</text>
+<line x1="405" y1="753" x2="690" y2="753" stroke="#94A3B8" stroke-width="1"/>
+<text x="413" y="764" dominant-baseline="central" class="mono-sm">+ hasCapacity(): boolean</text>
+<text x="413" y="778" dominant-baseline="central" class="mono-sm">+ setStatus(s: CrewStatus): void</text>
+</g>
+<g class="box-shadow">
+<rect x="775" y="600" width="320" height="178" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 775 605 Q 775 600 780 600 L 1090 600 Q 1095 600 1095 605 L 1095 628 L 775 628 Z" fill="#0F2942"/>
+<text x="935.0" y="614.0" text-anchor="middle" dominant-baseline="central" class="label-white">ResolutionProof</text>
+<text x="783" y="639" dominant-baseline="central" class="mono-sm">- id: int</text>
+<text x="783" y="653" dominant-baseline="central" class="mono-sm">- dispatchOrderId: int</text>
+<text x="783" y="667" dominant-baseline="central" class="mono-sm">- uploadedById: int</text>
+<text x="783" y="681" dominant-baseline="central" class="mono-sm">- proofType: ProofType (BEFORE|AFTER)</text>
+<text x="783" y="695" dominant-baseline="central" class="mono-sm">- imageUrl: string</text>
+<text x="783" y="709" dominant-baseline="central" class="mono-sm">- caption: string</text>
+<text x="783" y="723" dominant-baseline="central" class="mono-sm">- capturedAt: datetime</text>
+<line x1="775" y1="738" x2="1095" y2="738" stroke="#94A3B8" stroke-width="1"/>
+<text x="783" y="749" dominant-baseline="central" class="mono-sm">+ validateImageMime(): boolean</text>
+<text x="783" y="763" dominant-baseline="central" class="mono-sm">+ getGeoMetadata(): GeoPoint</text>
+</g>
+<path d="M 412 162 L 412 240" class="edge" marker-end="url(#arrow)"/>
+<text x="400" y="177" class="label-xs">1</text>
+<text x="386" y="232" class="label-xs">0..*</text>
+<text x="418" y="218" class="label-xs">submits</text>
+<line x1="290" y1="355" x2="380" y2="355" class="edge" marker-end="url(#arrow)"/>
+<text x="298" y="346" class="label-xs">1</text>
+<text x="355" y="346" class="label-xs">0..*</text>
+<text x="335" y="370" text-anchor="middle" class="label-xs">locates</text>
+<path d="M 675 268 L 718 268 L 718 320 L 675 320" class="edge" marker-end="url(#arrow)"/>
+<text x="724" y="295" class="label-xs">mergedInto</text>
+<text x="682" y="261" class="label-xs">0..*</text>
+<text x="682" y="333" class="label-xs">0..1</text>
+<line x1="675" y1="380" x2="775" y2="380" class="edge" marker-end="url(#arrow)"/>
+<text x="683" y="371" class="label-xs">1</text>
+<text x="748" y="371" class="label-xs">0..*</text>
+<text x="725" y="396" text-anchor="middle" class="label-xs">routed via</text>
+<path d="M 685 162 L 685 215 L 860 215 L 860 260" class="edge" marker-end="url(#arrow)"/>
+<text x="692" y="208" class="label-xs">1</text>
+<text x="866" y="250" class="label-xs">0..*</text>
+<text x="772" y="208" text-anchor="middle" class="label-xs">issues</text>
+<path d="M 435 504 L 435 568 L 220 568 L 220 610" class="edge" marker-start="url(#diamond-filled)"/>
+<text x="444" y="520" class="label-xs">1</text>
+<text x="228" y="600" class="label-xs">1..*</text>
+<text x="328" y="560" text-anchor="middle" class="label-xs">composed of (audit)</text>
+<line x1="935" y1="486" x2="935" y2="600" class="edge" marker-start="url(#diamond-filled)"/>
+<text x="944" y="505" class="label-xs">1</text>
+<text x="944" y="590" class="label-xs">0..*</text>
+<text x="945" y="546" class="label-xs">owns proofs</text>
+<path d="M 165 446 L 165 530 L 495 530 L 495 615" class="edge" marker-start="url(#diamond-hollow)"/>
+<text x="174" y="466" class="label-xs">1</text>
+<text x="502" y="606" class="label-xs">0..*</text>
+<text x="295" y="521" text-anchor="middle" class="label-xs">aggregates crews</text>
+<path d="M 690 660 L 732 660 L 732 450 L 775 450" class="edge" marker-end="url(#arrow)"/>
+<text x="698" y="652" class="label-xs">1</text>
+<text x="748" y="442" class="label-xs">0..*</text>
+<text x="723" y="555" text-anchor="middle" class="label-xs" transform="rotate(-90 723 555)">assigned to</text>
+<path d="M 547 791 L 547 808 L 1126 808 L 1126 56 L 842 56 L 842 66" class="edge" marker-start="url(#diamond-hollow)"/>
+<text x="556" y="803" class="label-xs">1</text>
+<text x="850" y="61" class="label-xs">1..*</text>
+<text x="1115" y="440" text-anchor="middle" class="label-xs" transform="rotate(-90 1115 440)">FieldCrew aggregates FieldTechnicians</text>
+<rect x="40" y="820" width="1055" height="34" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="60" y="837" dominant-baseline="central" class="label-xs" font-weight="700">UML Relationships Shown:</text>
+<text x="225" y="837" dominant-baseline="central" class="label-xs">──▷ Generalization (Inheritance)   |   ◆── Composition (Strong Ownership)   |   ◇── Aggregation (Shared Membership)   |   ──▶ Directed Association</text>
+</svg>

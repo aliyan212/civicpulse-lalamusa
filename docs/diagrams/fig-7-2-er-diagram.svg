@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 840" width="1140" height="840" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1140" height="840" fill="#FFFFFF" rx="8"/>
+<text x="570.0" y="25" text-anchor="middle" class="title">Figure 7.2 — CivicPulse Relational Database Schema (ER Diagram)</text>
+<text x="570.0" y="43" text-anchor="middle" class="subtitle">7 Normalized Relational Tables with Primary Keys (PK), Foreign Keys (FK), Unique Keys (UK) &amp; Crow&#39;s-Foot Cardinalities</text>
+<g class="box-shadow">
+<rect x="32" y="94" width="285" height="178" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 32 99 Q 32 94 37 94 L 312 94 Q 317 94 317 99 L 317 120 L 32 120 Z" fill="#0F2942"/>
+<text x="174.5" y="107.0" text-anchor="middle" dominant-baseline="central" class="label-white">users</text>
+<rect x="38" y="124.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="51" y="131" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="70" y="131" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="309" y="131" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<text x="70" y="147" dominant-baseline="central" class="mono-sm" font-weight="400">full_name</text>
+<text x="309" y="147" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(120)</text>
+<rect x="38" y="156.5" width="26" height="13" rx="3" fill="#E2E8F0"/>
+<text x="51" y="163" text-anchor="middle" dominant-baseline="central" class="badge" fill="#475569">UK</text>
+<text x="70" y="163" dominant-baseline="central" class="mono-sm" font-weight="700">email</text>
+<text x="309" y="163" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(180)</text>
+<text x="70" y="179" dominant-baseline="central" class="mono-sm" font-weight="400">password_hash</text>
+<text x="309" y="179" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(255)</text>
+<text x="70" y="195" dominant-baseline="central" class="mono-sm" font-weight="400">phone</text>
+<text x="309" y="195" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(30)</text>
+<text x="70" y="211" dominant-baseline="central" class="mono-sm" font-weight="400">role</text>
+<text x="309" y="211" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(30)</text>
+<rect x="38" y="220.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="51" y="227" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="70" y="227" dominant-baseline="central" class="mono-sm" font-weight="700">crew_id</text>
+<text x="309" y="227" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER NULL</text>
+<text x="70" y="243" dominant-baseline="central" class="mono-sm" font-weight="400">is_active</text>
+<text x="309" y="243" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">BOOLEAN</text>
+<text x="70" y="259" dominant-baseline="central" class="mono-sm" font-weight="400">created_at</text>
+<text x="309" y="259" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<g class="box-shadow">
+<rect x="395" y="94" width="325" height="290" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 395 99 Q 395 94 400 94 L 715 94 Q 720 94 720 99 L 720 120 L 395 120 Z" fill="#0F2942"/>
+<text x="557.5" y="107.0" text-anchor="middle" dominant-baseline="central" class="label-white">incident_reports</text>
+<rect x="401" y="124.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="414" y="131" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="433" y="131" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="712" y="131" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<rect x="401" y="140.5" width="26" height="13" rx="3" fill="#E2E8F0"/>
+<text x="414" y="147" text-anchor="middle" dominant-baseline="central" class="badge" fill="#475569">UK</text>
+<text x="433" y="147" dominant-baseline="central" class="mono-sm" font-weight="700">tracking_code</text>
+<text x="712" y="147" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(24)</text>
+<rect x="401" y="156.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="414" y="163" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="433" y="163" dominant-baseline="central" class="mono-sm" font-weight="700">reporter_id</text>
+<text x="712" y="163" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → users</text>
+<rect x="401" y="172.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="414" y="179" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="433" y="179" dominant-baseline="central" class="mono-sm" font-weight="700">zone_id</text>
+<text x="712" y="179" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → zones</text>
+<rect x="401" y="188.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="414" y="195" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="433" y="195" dominant-baseline="central" class="mono-sm" font-weight="700">merged_into_id</text>
+<text x="712" y="195" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER NULL</text>
+<text x="433" y="211" dominant-baseline="central" class="mono-sm" font-weight="400">title</text>
+<text x="712" y="211" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(160)</text>
+<text x="433" y="227" dominant-baseline="central" class="mono-sm" font-weight="400">description</text>
+<text x="712" y="227" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TEXT</text>
+<text x="433" y="243" dominant-baseline="central" class="mono-sm" font-weight="400">category</text>
+<text x="712" y="243" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(30)</text>
+<text x="433" y="259" dominant-baseline="central" class="mono-sm" font-weight="400">severity</text>
+<text x="712" y="259" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(20)</text>
+<text x="433" y="275" dominant-baseline="central" class="mono-sm" font-weight="400">status</text>
+<text x="712" y="275" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(30)</text>
+<text x="433" y="291" dominant-baseline="central" class="mono-sm" font-weight="400">latitude / longitude</text>
+<text x="712" y="291" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">DECIMAL(9,6)</text>
+<text x="433" y="307" dominant-baseline="central" class="mono-sm" font-weight="400">address_label</text>
+<text x="712" y="307" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(255)</text>
+<text x="433" y="323" dominant-baseline="central" class="mono-sm" font-weight="400">initial_photo_url</text>
+<text x="712" y="323" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(500)</text>
+<text x="433" y="339" dominant-baseline="central" class="mono-sm" font-weight="400">duplicate_count</text>
+<text x="712" y="339" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<text x="433" y="355" dominant-baseline="central" class="mono-sm" font-weight="400">citizen_feedback</text>
+<text x="712" y="355" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TEXT NULL</text>
+<text x="433" y="371" dominant-baseline="central" class="mono-sm" font-weight="400">created_at / updated_at</text>
+<text x="712" y="371" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<g class="box-shadow">
+<rect x="800" y="94" width="305" height="226" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 800 99 Q 800 94 805 94 L 1100 94 Q 1105 94 1105 99 L 1105 120 L 800 120 Z" fill="#0F2942"/>
+<text x="952.5" y="107.0" text-anchor="middle" dominant-baseline="central" class="label-white">dispatch_orders</text>
+<rect x="806" y="124.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="819" y="131" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="838" y="131" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="1097" y="131" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<rect x="806" y="140.5" width="26" height="13" rx="3" fill="#E2E8F0"/>
+<text x="819" y="147" text-anchor="middle" dominant-baseline="central" class="badge" fill="#475569">UK</text>
+<text x="838" y="147" dominant-baseline="central" class="mono-sm" font-weight="700">order_code</text>
+<text x="1097" y="147" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(24)</text>
+<rect x="806" y="156.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="819" y="163" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="838" y="163" dominant-baseline="central" class="mono-sm" font-weight="700">incident_id</text>
+<text x="1097" y="163" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → incidents</text>
+<rect x="806" y="172.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="819" y="179" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="838" y="179" dominant-baseline="central" class="mono-sm" font-weight="700">dispatcher_id</text>
+<text x="1097" y="179" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → users</text>
+<rect x="806" y="188.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="819" y="195" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="838" y="195" dominant-baseline="central" class="mono-sm" font-weight="700">crew_id</text>
+<text x="1097" y="195" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → crews</text>
+<text x="838" y="211" dominant-baseline="central" class="mono-sm" font-weight="400">priority</text>
+<text x="1097" y="211" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(20)</text>
+<text x="838" y="227" dominant-baseline="central" class="mono-sm" font-weight="400">status</text>
+<text x="1097" y="227" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(25)</text>
+<text x="838" y="243" dominant-baseline="central" class="mono-sm" font-weight="400">dispatch_notes</text>
+<text x="1097" y="243" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TEXT NULL</text>
+<text x="838" y="259" dominant-baseline="central" class="mono-sm" font-weight="400">scheduled_for</text>
+<text x="1097" y="259" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP NULL</text>
+<text x="838" y="275" dominant-baseline="central" class="mono-sm" font-weight="400">started_at</text>
+<text x="1097" y="275" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP NULL</text>
+<text x="838" y="291" dominant-baseline="central" class="mono-sm" font-weight="400">completed_at</text>
+<text x="1097" y="291" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP NULL</text>
+<text x="838" y="307" dominant-baseline="central" class="mono-sm" font-weight="400">created_at</text>
+<text x="1097" y="307" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<g class="box-shadow">
+<rect x="32" y="360" width="260" height="146" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 32 365 Q 32 360 37 360 L 287 360 Q 292 360 292 365 L 292 386 L 32 386 Z" fill="#0F2942"/>
+<text x="162.0" y="373.0" text-anchor="middle" dominant-baseline="central" class="label-white">district_zones</text>
+<rect x="38" y="390.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="51" y="397" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="70" y="397" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="284" y="397" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<rect x="38" y="406.5" width="26" height="13" rx="3" fill="#E2E8F0"/>
+<text x="51" y="413" text-anchor="middle" dominant-baseline="central" class="badge" fill="#475569">UK</text>
+<text x="70" y="413" dominant-baseline="central" class="mono-sm" font-weight="700">zone_code</text>
+<text x="284" y="413" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(20)</text>
+<text x="70" y="429" dominant-baseline="central" class="mono-sm" font-weight="400">name</text>
+<text x="284" y="429" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(100)</text>
+<text x="70" y="445" dominant-baseline="central" class="mono-sm" font-weight="400">boundary_summary</text>
+<text x="284" y="445" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(255)</text>
+<text x="70" y="461" dominant-baseline="central" class="mono-sm" font-weight="400">center_lat / lng</text>
+<text x="284" y="461" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">DECIMAL(9,6)</text>
+<text x="70" y="477" dominant-baseline="central" class="mono-sm" font-weight="400">sla_hours</text>
+<text x="284" y="477" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<text x="70" y="493" dominant-baseline="central" class="mono-sm" font-weight="400">created_at</text>
+<text x="284" y="493" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<g class="box-shadow">
+<rect x="32" y="585" width="275" height="162" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 32 590 Q 32 585 37 585 L 302 585 Q 307 585 307 590 L 307 611 L 32 611 Z" fill="#0F2942"/>
+<text x="169.5" y="598.0" text-anchor="middle" dominant-baseline="central" class="label-white">field_crews</text>
+<rect x="38" y="615.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="51" y="622" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="70" y="622" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="299" y="622" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<rect x="38" y="631.5" width="26" height="13" rx="3" fill="#E2E8F0"/>
+<text x="51" y="638" text-anchor="middle" dominant-baseline="central" class="badge" fill="#475569">UK</text>
+<text x="70" y="638" dominant-baseline="central" class="mono-sm" font-weight="700">crew_code</text>
+<text x="299" y="638" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(20)</text>
+<text x="70" y="654" dominant-baseline="central" class="mono-sm" font-weight="400">name</text>
+<text x="299" y="654" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(100)</text>
+<text x="70" y="670" dominant-baseline="central" class="mono-sm" font-weight="400">specialty</text>
+<text x="299" y="670" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(40)</text>
+<rect x="38" y="679.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="51" y="686" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="70" y="686" dominant-baseline="central" class="mono-sm" font-weight="700">zone_id</text>
+<text x="299" y="686" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → zones</text>
+<text x="70" y="702" dominant-baseline="central" class="mono-sm" font-weight="400">status</text>
+<text x="299" y="702" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(20)</text>
+<text x="70" y="718" dominant-baseline="central" class="mono-sm" font-weight="400">max_active_orders</text>
+<text x="299" y="718" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<text x="70" y="734" dominant-baseline="central" class="mono-sm" font-weight="400">created_at</text>
+<text x="299" y="734" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<g class="box-shadow">
+<rect x="395" y="555" width="310" height="146" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 395 560 Q 395 555 400 555 L 700 555 Q 705 555 705 560 L 705 581 L 395 581 Z" fill="#0F2942"/>
+<text x="550.0" y="568.0" text-anchor="middle" dominant-baseline="central" class="label-white">status_history</text>
+<rect x="401" y="585.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="414" y="592" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="433" y="592" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="697" y="592" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<rect x="401" y="601.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="414" y="608" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="433" y="608" dominant-baseline="central" class="mono-sm" font-weight="700">incident_id</text>
+<text x="697" y="608" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → incidents</text>
+<rect x="401" y="617.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="414" y="624" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="433" y="624" dominant-baseline="central" class="mono-sm" font-weight="700">changed_by_id</text>
+<text x="697" y="624" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → users</text>
+<text x="433" y="640" dominant-baseline="central" class="mono-sm" font-weight="400">from_status</text>
+<text x="697" y="640" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(30) NULL</text>
+<text x="433" y="656" dominant-baseline="central" class="mono-sm" font-weight="400">to_status</text>
+<text x="697" y="656" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(30)</text>
+<text x="433" y="672" dominant-baseline="central" class="mono-sm" font-weight="400">remarks</text>
+<text x="697" y="672" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TEXT NULL</text>
+<text x="433" y="688" dominant-baseline="central" class="mono-sm" font-weight="400">changed_at</text>
+<text x="697" y="688" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<g class="box-shadow">
+<rect x="800" y="515" width="305" height="162" rx="5" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.6"/>
+<path d="M 800 520 Q 800 515 805 515 L 1100 515 Q 1105 515 1105 520 L 1105 541 L 800 541 Z" fill="#0F2942"/>
+<text x="952.5" y="528.0" text-anchor="middle" dominant-baseline="central" class="label-white">resolution_proofs</text>
+<rect x="806" y="545.5" width="26" height="13" rx="3" fill="#DBEAFE"/>
+<text x="819" y="552" text-anchor="middle" dominant-baseline="central" class="badge" fill="#1D4ED8">PK</text>
+<text x="838" y="552" dominant-baseline="central" class="mono-sm" font-weight="700">id</text>
+<text x="1097" y="552" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER</text>
+<rect x="806" y="561.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="819" y="568" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="838" y="568" dominant-baseline="central" class="mono-sm" font-weight="700">dispatch_order_id</text>
+<text x="1097" y="568" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → orders</text>
+<rect x="806" y="577.5" width="26" height="13" rx="3" fill="#FEF3C7"/>
+<text x="819" y="584" text-anchor="middle" dominant-baseline="central" class="badge" fill="#B45309">FK</text>
+<text x="838" y="584" dominant-baseline="central" class="mono-sm" font-weight="700">uploaded_by_id</text>
+<text x="1097" y="584" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">INTEGER → users</text>
+<text x="838" y="600" dominant-baseline="central" class="mono-sm" font-weight="400">proof_type</text>
+<text x="1097" y="600" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(15)</text>
+<text x="838" y="616" dominant-baseline="central" class="mono-sm" font-weight="400">image_url</text>
+<text x="1097" y="616" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(500)</text>
+<text x="838" y="632" dominant-baseline="central" class="mono-sm" font-weight="400">caption</text>
+<text x="1097" y="632" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">VARCHAR(255)</text>
+<text x="838" y="648" dominant-baseline="central" class="mono-sm" font-weight="400">captured_lat / lng</text>
+<text x="1097" y="648" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">DECIMAL(9,6)</text>
+<text x="838" y="664" dominant-baseline="central" class="mono-sm" font-weight="400">captured_at</text>
+<text x="1097" y="664" text-anchor="end" dominant-baseline="central" class="mono-sm" fill="#64748B">TIMESTAMP</text>
+</g>
+<line x1="317" y1="158" x2="395" y2="158" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="356" y="148" text-anchor="middle" class="label-xs">reports (1:N)</text>
+<line x1="720" y1="158" x2="800" y2="158" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="760" y="148" text-anchor="middle" class="label-xs">1:N</text>
+<path d="M 720 195 L 758 195 L 758 240 L 720 240" class="edge-teal" marker-end="url(#crow-one)"/>
+<text x="760" y="256" text-anchor="middle" class="label-xs" fill="#0D7490">merge (N:1)</text>
+<path d="M 292 420 L 346 420 L 346 182 L 395 182" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="322" y="410" text-anchor="middle" class="label-xs">1:N</text>
+<line x1="162" y1="506" x2="162" y2="585" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="195" y="548" class="label-xs">covers (1:N)</text>
+<path d="M 32 650 L 12 650 L 12 224 L 32 224" class="edge-dashed" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<line x1="550" y1="384" x2="550" y2="555" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="598" y="470" class="label-xs">audit trail (1:N)</text>
+<path d="M 317 268 L 368 268 L 368 608 L 395 608" class="edge-dashed" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<line x1="952" y1="320" x2="952" y2="515" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="1008" y="418" class="label-xs">proofs (1:N)</text>
+<path d="M 307 715 L 762 715 L 762 290 L 800 290" class="edge" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<text x="750" y="490" text-anchor="middle" class="label-xs" transform="rotate(-90 750 490)">executes orders (1:N)</text>
+<path d="M 174 94 L 174 70 L 952 70 L 952 94" class="edge-dashed" marker-start="url(#crow-one)" marker-end="url(#crow-many)"/>
+<rect x="500.8" y="61.0" width="118.4" height="18" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.9"/>
+<text x="560.0" y="70.0" text-anchor="middle" dominant-baseline="central" class="label-xs">dispatcher_id (1:N)</text>
+<rect x="32" y="780" width="1073" height="40" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="568" y="800" text-anchor="middle" dominant-baseline="central" class="label-xs">Key Badges: [PK] Primary Key  ·  [FK] Foreign Key (Enforced Referential Integrity)  ·  [UK] Unique Index  ·  Solid Lines: Core Domain FKs  ·  Dashed Lines: User/Crew Reference FKs</text>
+</svg>

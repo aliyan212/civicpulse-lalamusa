@@ -1,0 +1,19 @@
+{
+  "name": "civicpulse-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CivicPulse — Civic Utility & Road Hazard Dispatch Tracker (SE Project Part A + Part B)",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "install:all": "npm install --include=dev --prefix server && npm install --include=dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "test:api": "npm run test --prefix server"
+  }
+}

@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" width="1080" height="760" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="760" fill="#FFFFFF" rx="8"/>
+<text x="540.0" y="25" text-anchor="middle" class="title">Figure 4.1 — CivicPulse UML Use Case Diagram</text>
+<text x="540.0" y="43" text-anchor="middle" class="subtitle">13 Use Cases Across 4 Human Roles + 1 Secondary System with &lt;&lt;include&gt;&gt; and &lt;&lt;extend&gt;&gt; Stereotypes</text>
+<rect x="175" y="64" width="730" height="670" rx="10" fill="#F8FAFC" stroke="#0F2942" stroke-width="2"/>
+<rect x="175" y="64" width="730" height="32" rx="10" fill="#0F2942"/>
+<rect x="175" y="84" width="730" height="12" fill="#0F2942"/>
+<text x="540" y="81" text-anchor="middle" dominant-baseline="central" class="label-white">CivicPulse Web System Boundary</text>
+<g>
+<circle cx="78" cy="140" r="9" fill="#FFFFFF" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="149" x2="78" y2="174" stroke="#0F2942" stroke-width="2"/>
+<line x1="64" y1="157" x2="92" y2="157" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="174" x2="66" y2="192" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="174" x2="90" y2="192" stroke="#0F2942" stroke-width="2"/>
+<text x="78" y="206" text-anchor="middle" class="label">Citizen</text>
+<text x="78" y="220" text-anchor="middle" class="label-xs">(Reporter)</text>
+</g>
+<g>
+<circle cx="78" cy="375" r="9" fill="#FFFFFF" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="384" x2="78" y2="409" stroke="#0F2942" stroke-width="2"/>
+<line x1="64" y1="392" x2="92" y2="392" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="409" x2="66" y2="427" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="409" x2="90" y2="427" stroke="#0F2942" stroke-width="2"/>
+<text x="78" y="441" text-anchor="middle" class="label">Dispatch Officer</text>
+<text x="78" y="455" text-anchor="middle" class="label-xs">(Triage &amp; Route)</text>
+</g>
+<g>
+<circle cx="78" cy="585" r="9" fill="#FFFFFF" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="594" x2="78" y2="619" stroke="#0F2942" stroke-width="2"/>
+<line x1="64" y1="602" x2="92" y2="602" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="619" x2="66" y2="637" stroke="#0F2942" stroke-width="2"/>
+<line x1="78" y1="619" x2="90" y2="637" stroke="#0F2942" stroke-width="2"/>
+<text x="78" y="651" text-anchor="middle" class="label">Field Technician</text>
+<text x="78" y="665" text-anchor="middle" class="label-xs">(Repair Crew)</text>
+</g>
+<g>
+<circle cx="996" cy="340" r="9" fill="#FFFFFF" stroke="#0F2942" stroke-width="2"/>
+<line x1="996" y1="349" x2="996" y2="374" stroke="#0F2942" stroke-width="2"/>
+<line x1="982" y1="357" x2="1010" y2="357" stroke="#0F2942" stroke-width="2"/>
+<line x1="996" y1="374" x2="984" y2="392" stroke="#0F2942" stroke-width="2"/>
+<line x1="996" y1="374" x2="1008" y2="392" stroke="#0F2942" stroke-width="2"/>
+<text x="996" y="406" text-anchor="middle" class="label">Municipal Admin</text>
+<text x="996" y="420" text-anchor="middle" class="label-xs">(System Admin)</text>
+</g>
+<g class="box-shadow">
+<rect x="924" y="550" width="140" height="62" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+<text x="994.0" y="574.0" text-anchor="middle" dominant-baseline="central" class="label">Notification &amp;</text>
+<text x="994.0" y="591.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Map Service</text>
+</g>
+<text x="994" y="542" text-anchor="middle" class="stereo">&lt;&lt;secondary actor&gt;&gt;</text>
+<g class="box-shadow">
+<ellipse cx="325" cy="142" rx="118" ry="27" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="135.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-02: Submit Geo-Tagged</text>
+<text x="325.0" y="148.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Hazard Report</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="325" cy="214" rx="118" ry="27" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="207.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-06: Confirm Incident</text>
+<text x="325.0" y="220.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Closure &amp; Feedback</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="325" cy="286" rx="118" ry="25" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="279.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-09: View Incident</text>
+<text x="325.0" y="292.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Timeline &amp; Live Map</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="325" cy="366" rx="118" ry="27" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="359.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-07: Triage &amp; Filter</text>
+<text x="325.0" y="372.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Incident Queue</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="325" cy="444" rx="118" ry="27" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="437.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-04: Assign Field Crew</text>
+<text x="325.0" y="450.2" text-anchor="middle" dominant-baseline="central" class="label-sm">&amp; Priority Dispatch</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="325" cy="558" rx="118" ry="27" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="551.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-08: Accept Dispatch &amp;</text>
+<text x="325.0" y="564.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Update Repair Progress</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="325" cy="646" rx="118" ry="27" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.6"/>
+<text x="325.0" y="639.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-05: Upload Before/After</text>
+<text x="325.0" y="652.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Repair Proof &amp; Resolve</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="720" cy="142" rx="118" ry="26" fill="#ECFEFF" stroke="#0F2942" stroke-width="1.6"/>
+<text x="720.0" y="135.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-01: Authenticate &amp;</text>
+<text x="720.0" y="148.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Verify RBAC Session</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="720" cy="214" rx="118" ry="26" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.6"/>
+<text x="720.0" y="207.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-10: Reopen Unresolved</text>
+<text x="720.0" y="220.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Incident</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="720" cy="366" rx="118" ry="26" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.6"/>
+<text x="720.0" y="359.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-03: Merge Duplicate</text>
+<text x="720.0" y="372.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Incidents</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="720" cy="444" rx="118" ry="26" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+<text x="720.0" y="437.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-11: Manage Zones,</text>
+<text x="720.0" y="450.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Crews &amp; User Roles</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="720" cy="520" rx="118" ry="26" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.6"/>
+<text x="720.0" y="513.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-12: View SLA &amp;</text>
+<text x="720.0" y="526.2" text-anchor="middle" dominant-baseline="central" class="label-sm">Zone KPI Analytics</text>
+</g>
+<g class="box-shadow">
+<ellipse cx="720" cy="610" rx="118" ry="28" fill="#ECFEFF" stroke="#0F2942" stroke-width="1.6"/>
+<text x="720.0" y="603.8" text-anchor="middle" dominant-baseline="central" class="label-sm">UC-13: Record Audit Trail</text>
+<text x="720.0" y="616.2" text-anchor="middle" dominant-baseline="central" class="label-sm">&amp; Dispatch Alert</text>
+</g>
+<line x1="100" y1="158" x2="207" y2="142" class="edge"/>
+<line x1="100" y1="170" x2="207" y2="214" class="edge"/>
+<line x1="100" y1="184" x2="207" y2="286" class="edge"/>
+<line x1="100" y1="382" x2="207" y2="294" class="edge"/>
+<line x1="100" y1="395" x2="207" y2="366" class="edge"/>
+<line x1="100" y1="408" x2="207" y2="444" class="edge"/>
+<line x1="100" y1="600" x2="207" y2="558" class="edge"/>
+<line x1="100" y1="615" x2="207" y2="646" class="edge"/>
+<line x1="974" y1="354" x2="838" y2="142" class="edge"/>
+<line x1="974" y1="364" x2="838" y2="444" class="edge"/>
+<line x1="974" y1="374" x2="838" y2="520" class="edge"/>
+<line x1="838" y1="610" x2="924" y2="582" class="edge"/>
+<line x1="443" y1="142" x2="602" y2="142" class="edge-dashed" marker-end="url(#arrow-open)"/>
+<text x="522" y="133" text-anchor="middle" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="602" y1="214" x2="443" y2="214" class="edge-dashed" marker-end="url(#arrow-open)"/>
+<text x="522" y="205" text-anchor="middle" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<line x1="602" y1="366" x2="443" y2="366" class="edge-dashed" marker-end="url(#arrow-open)"/>
+<text x="522" y="357" text-anchor="middle" class="stereo">&lt;&lt;extend&gt;&gt;</text>
+<path d="M 412 464 Q 520 535 612 598" class="edge-dashed" marker-end="url(#arrow-open)"/>
+<rect x="481.2" y="521.0" width="73.6" height="18" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="518.0" y="530.0" text-anchor="middle" dominant-baseline="central" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<line x1="443" y1="638" x2="602" y2="616" class="edge-dashed" marker-end="url(#arrow-open)"/>
+<text x="522" y="616" text-anchor="middle" class="stereo">&lt;&lt;include&gt;&gt;</text>
+<rect x="525" y="660" width="358" height="58" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="538" y="676" class="label-sm" font-weight="700">Notation Legend:</text>
+<circle cx="545" cy="696" r="5" fill="#ECFEFF" stroke="#0F2942"/>
+<text x="556" y="699" class="label-xs">Shared &lt;&lt;include&gt;&gt;</text>
+<circle cx="662" cy="696" r="5" fill="#FFF7ED" stroke="#C2410C"/>
+<text x="673" y="699" class="label-xs">Conditional &lt;&lt;extend&gt;&gt;</text>
+<circle cx="792" cy="696" r="5" fill="#EFF6FF" stroke="#1D4ED8"/>
+<text x="803" y="699" class="label-xs">Admin Scope</text>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" width="1040" height="660" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1040" height="660" fill="#FFFFFF" rx="8"/>
+<text x="520.0" y="26" text-anchor="middle" class="title">Figure 2.1 — CivicPulse System Context Diagram (Level -1)</text>
+<text x="520.0" y="44" text-anchor="middle" class="subtitle">Single Central System Process with 5 External Entities and High-Level Data Flows (No Data Stores)</text>
+<g class="box-shadow">
+<circle cx="520" cy="310" r="108" fill="#0F2942" stroke="#0D7490" stroke-width="3"/>
+<circle cx="520" cy="310" r="102" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="520" y="272" text-anchor="middle" class="label-white-sm">PROCESS 0.0</text>
+<text x="520" y="298" text-anchor="middle" style="font-family:'Inter', 'Helvetica Neue', Arial, sans-serif;font-size:18px;font-weight:800;fill:#FFFFFF;">CivicPulse</text>
+<text x="520.0" y="321.0" text-anchor="middle" dominant-baseline="central" class="label-white-sm">Civic Utility &amp; Road</text>
+<text x="520.0" y="336.0" text-anchor="middle" dominant-baseline="central" class="label-white-sm">Hazard Dispatch</text>
+<text x="520.0" y="351.0" text-anchor="middle" dominant-baseline="central" class="label-white-sm">Tracker System</text>
+</g>
+<g class="box-shadow">
+<rect x="30" y="88" width="178" height="66" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="119.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="label">Citizen</text>
+<text x="119.0" y="131.0" text-anchor="middle" dominant-baseline="central" class="label-xs">External Entity (Reporter)</text>
+</g>
+<g class="box-shadow">
+<rect x="30" y="412" width="178" height="66" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="119.0" y="438.0" text-anchor="middle" dominant-baseline="central" class="label">Field Technician</text>
+<text x="119.0" y="455.0" text-anchor="middle" dominant-baseline="central" class="label-xs">External Entity (Repair Crew)</text>
+</g>
+<g class="box-shadow">
+<rect x="832" y="88" width="178" height="66" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="921.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="label">Dispatch Officer</text>
+<text x="921.0" y="131.0" text-anchor="middle" dominant-baseline="central" class="label-xs">External Entity (Dispatcher)</text>
+</g>
+<g class="box-shadow">
+<rect x="832" y="412" width="178" height="66" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="921.0" y="438.0" text-anchor="middle" dominant-baseline="central" class="label">Municipal Admin</text>
+<text x="921.0" y="455.0" text-anchor="middle" dominant-baseline="central" class="label-xs">External Entity (Administrator)</text>
+</g>
+<g class="box-shadow">
+<rect x="385" y="574" width="270" height="58" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+<text x="520.0" y="596.0" text-anchor="middle" dominant-baseline="central" class="label">Notification &amp; Map Service</text>
+<text x="520.0" y="613.0" text-anchor="middle" dominant-baseline="central" class="label-xs">External System (Email Alerts / OSM Geo)</text>
+</g>
+<path d="M 208 112 Q 355 104 438 228" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="224.0" y="109.0" width="236.0" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="342.0" y="118.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Hazard Report, GPS, Closure Confirmation</text>
+<path d="M 418 262 Q 280 226 142 154" class="edge" marker-end="url(#arrow)"/>
+<rect x="147.2" y="215.0" width="241.6" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="268.0" y="224.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Tracking ID, Repair Proof, Status Updates</text>
+<path d="M 832 112 Q 685 104 602 228" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="585.6" y="109.0" width="224.8" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="698.0" y="118.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Triage, Duplicate Merge, Crew Dispatch</text>
+<path d="M 622 262 Q 760 226 898 154" class="edge" marker-end="url(#arrow)"/>
+<rect x="645.6" y="215.0" width="252.8" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="772.0" y="224.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Incident Queue, Duplicate Alerts, Crew Load</text>
+<path d="M 208 456 Q 345 462 436 390" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="212.4" y="449.0" width="219.2" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="322.0" y="458.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Job Status, Before/After Repair Proof</text>
+<path d="M 418 358 Q 280 374 142 412" class="edge" marker-end="url(#arrow)"/>
+<rect x="163.2" y="359.0" width="213.6" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="270.0" y="368.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Assigned Dispatch Order &amp; Hazard Map</text>
+<path d="M 832 456 Q 695 462 604 390" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="619.6" y="449.0" width="196.8" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="718.0" y="458.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Zone/Crew Config, User Role Rules</text>
+<path d="M 622 358 Q 760 374 898 412" class="edge" marker-end="url(#arrow)"/>
+<rect x="657.6" y="359.0" width="224.8" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="770.0" y="368.0" text-anchor="middle" dominant-baseline="central" class="label-xs">SLA Analytics, Audit Logs, KPI Reports</text>
+<path d="M 495 418 L 495 574" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="337.6" y="515.0" width="140.8" height="18" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="408.0" y="524.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Alert Payloads &amp; Coords</text>
+<path d="M 545 574 L 545 418" class="edge" marker-end="url(#arrow)"/>
+<rect x="558.8" y="515.0" width="146.4" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="0.9"/>
+<text x="632.0" y="524.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Delivery Ack &amp; Map Tiles</text>
+</svg>

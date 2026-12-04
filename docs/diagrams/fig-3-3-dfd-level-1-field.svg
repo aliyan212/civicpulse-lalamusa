@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" width="1060" height="560" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1060" height="560" fill="#FFFFFF" rx="8"/>
+<text x="530.0" y="25" text-anchor="middle" class="title">Figure 3.3 — DFD Level 1: Process 4.0 (Field Execution &amp; Proof Verification)</text>
+<text x="530.0" y="43" text-anchor="middle" class="subtitle">Granular Decomposition into Sub-Processes 4.1 – 4.4 (Before/After Proof &amp; Citizen Handoff)</text>
+<g class="box-shadow">
+<rect x="24" y="175" width="148" height="56" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="98.0" y="203.0" text-anchor="middle" dominant-baseline="central" class="label">Field Technician</text>
+</g>
+<g class="box-shadow">
+<rect x="886" y="125" width="148" height="56" rx="5" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.8"/>
+<text x="960.0" y="153.0" text-anchor="middle" dominant-baseline="central" class="label">Citizen</text>
+</g>
+<g class="box-shadow">
+<rect x="886" y="285" width="148" height="56" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+<text x="960.0" y="306.0" text-anchor="middle" dominant-baseline="central" class="label">Notification</text>
+<text x="960.0" y="323.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Service</text>
+</g>
+<g class="box-shadow">
+<rect x="235" y="88" width="225" height="82" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 235 110 L 460 110" stroke="#0D7490" stroke-width="1.3"/>
+<text x="347.5" y="99.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">4.1</text>
+<text x="347.5" y="127.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Acknowledge Dispatch</text>
+<text x="347.5" y="140.0" text-anchor="middle" dominant-baseline="central" class="label-sm">&amp; Start On-Site Repair</text>
+<text x="347.5" y="153.0" text-anchor="middle" dominant-baseline="central" class="label-sm">(IN_PROGRESS)</text>
+</g>
+<g class="box-shadow">
+<rect x="560" y="88" width="235" height="82" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 560 110 L 795 110" stroke="#0D7490" stroke-width="1.3"/>
+<text x="677.5" y="99.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">4.2</text>
+<text x="677.5" y="127.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Validate &amp; Store</text>
+<text x="677.5" y="140.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Timestamped BEFORE /</text>
+<text x="677.5" y="153.0" text-anchor="middle" dominant-baseline="central" class="label-sm">AFTER Photo Proof</text>
+</g>
+<g class="box-shadow">
+<rect x="235" y="258" width="225" height="82" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 235 280 L 460 280" stroke="#0D7490" stroke-width="1.3"/>
+<text x="347.5" y="269.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">4.3</text>
+<text x="347.5" y="297.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Complete Order &amp;</text>
+<text x="347.5" y="310.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Transition Incident to</text>
+<text x="347.5" y="323.0" text-anchor="middle" dominant-baseline="central" class="label-sm">PENDING_CONFIRMATION</text>
+</g>
+<g class="box-shadow">
+<rect x="560" y="258" width="235" height="82" rx="12" fill="#F0FDFA" stroke="#0D7490" stroke-width="1.8"/>
+<path d="M 560 280 L 795 280" stroke="#0D7490" stroke-width="1.3"/>
+<text x="677.5" y="269.0" text-anchor="middle" dominant-baseline="central" class="label" fill="#0F2942">4.4</text>
+<text x="677.5" y="297.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Notify Citizen &amp;</text>
+<text x="677.5" y="310.0" text-anchor="middle" dominant-baseline="central" class="label-sm">Expose Proof Gallery</text>
+<text x="677.5" y="323.0" text-anchor="middle" dominant-baseline="central" class="label-sm">for Closure Review</text>
+</g>
+<g>
+<rect x="76" y="468" width="185" height="36" fill="#FFFBEB" stroke="none"/>
+<path d="M 261 468 L 76 468 L 76 504 L 261 504" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="110" y1="468" x2="110" y2="504" stroke="#B45309" stroke-width="1.4"/>
+<text x="93.0" y="486.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D4</text>
+<text x="118" y="486.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">DispatchOrders</text>
+</g>
+<g>
+<rect x="295" y="468" width="185" height="36" fill="#FFFBEB" stroke="none"/>
+<path d="M 480 468 L 295 468 L 295 504 L 480 504" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="329" y1="468" x2="329" y2="504" stroke="#B45309" stroke-width="1.4"/>
+<text x="312.0" y="486.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D3</text>
+<text x="337" y="486.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">IncidentReports</text>
+</g>
+<g>
+<rect x="515" y="468" width="195" height="36" fill="#FFFBEB" stroke="none"/>
+<path d="M 710 468 L 515 468 L 515 504 L 710 504" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="549" y1="468" x2="549" y2="504" stroke="#B45309" stroke-width="1.4"/>
+<text x="532.0" y="486.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D6</text>
+<text x="557" y="486.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">ResolutionProofs</text>
+</g>
+<g>
+<rect x="745" y="468" width="185" height="36" fill="#FFFBEB" stroke="none"/>
+<path d="M 930 468 L 745 468 L 745 504 L 930 504" fill="none" stroke="#B45309" stroke-width="1.7"/>
+<line x1="779" y1="468" x2="779" y2="504" stroke="#B45309" stroke-width="1.4"/>
+<text x="762.0" y="486.0" text-anchor="middle" dominant-baseline="central" class="label-sm" fill="#92400E" font-weight="700">D7</text>
+<text x="787" y="486.0" text-anchor="start" dominant-baseline="central" class="label-sm" fill="#1E293B">StatusHistory</text>
+</g>
+<path d="M 172 190 L 204 190 L 204 129 L 235 129" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="126.8" y="115.0" width="90.4" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="172.0" y="124.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Accept / Start</text>
+<path d="M 172 216 L 204 216 L 204 299 L 235 299" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="118.0" y="251.0" width="96.0" height="18" rx="4" fill="#ECFEFF" stroke="#0D7490" stroke-width="0.9"/>
+<text x="166.0" y="260.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Submit Complete</text>
+<path d="M 460 129 L 560 129" class="edge" marker-end="url(#arrow)"/>
+<rect x="470.4" y="105.0" width="79.2" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="510.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Active Order</text>
+<path d="M 650 170 L 650 214 L 347 214 L 347 258" class="edge" marker-end="url(#arrow)"/>
+<rect x="418.4" y="205.0" width="163.2" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="500.0" y="214.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Verified AFTER Proof Exists</text>
+<path d="M 460 299 L 560 299" class="edge" marker-end="url(#arrow)"/>
+<rect x="464.8" y="273.0" width="90.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="510.0" y="282.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Status Updated</text>
+<path d="M 795 282 L 842 282 L 842 153 L 886 153" class="edge" marker-end="url(#arrow)"/>
+<rect x="796.8" y="205.0" width="90.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="842.0" y="214.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Proof &amp; Prompt</text>
+<path d="M 795 313 L 886 313" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<rect x="805.2" y="327.0" width="73.6" height="18" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="0.9"/>
+<text x="842.0" y="336.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Email/Alert</text>
+<path d="M 275 340 L 275 398 L 168 398 L 168 468" class="edge-dashed" marker-end="url(#arrow)"/>
+<rect x="132.4" y="389.0" width="79.2" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="172.0" y="398.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Update Order</text>
+<path d="M 388 340 L 388 468" class="edge-dashed" marker-end="url(#arrow)"/>
+<rect x="314.8" y="403.0" width="146.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="388.0" y="412.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Set PENDING_CONFIRMATION</text>
+<path d="M 755 170 L 755 206 L 816 206 L 816 426 L 612 426 L 612 468" class="edge-dashed" marker-end="url(#arrow)"/>
+<rect x="552.8" y="417.0" width="118.4" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="612.0" y="426.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Save Proof Metadata</text>
+<path d="M 745 340 L 745 384 L 845 384 L 845 468" class="edge-dashed" marker-end="url(#arrow)"/>
+<rect x="788.6" y="375.0" width="112.8" height="18" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="845.0" y="384.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Append Audit Entry</text>
+</svg>

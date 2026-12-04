@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img">
+
+  <defs>
+    <style>
+      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
+      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
+      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
+      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
+      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
+      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
+      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
+      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
+      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
+      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
+      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
+      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
+      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
+      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
+      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
+    </marker>
+    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
+    </marker>
+    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
+      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
+      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="620" fill="#FFFFFF" rx="8"/>
+<text x="560.0" y="25" text-anchor="middle" class="title">Figure 6.1 — Sequence Diagram 1: User Authentication &amp; RBAC Session Issuance</text>
+<text x="560.0" y="43" text-anchor="middle" class="subtitle">End-to-End Login Flow with bcrypt Verification, JWT Signing, and Alt Error Handling</text>
+<line x1="125" y1="110" x2="125" y2="578" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,5"/>
+<g class="box-shadow">
+<rect x="30.0" y="66" width="190" height="44" rx="6" fill="#0D7490"/>
+<text x="125" y="82" text-anchor="middle" dominant-baseline="central" class="label-white">Citizen / User</text>
+<text x="125" y="98" text-anchor="middle" dominant-baseline="central" class="label-white-sm">Browser Actor</text>
+</g>
+<rect x="65" y="578" width="120" height="22" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+<text x="125" y="589" text-anchor="middle" dominant-baseline="central" class="label-xs">Citizen / User</text>
+<line x1="410" y1="110" x2="410" y2="578" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,5"/>
+<g class="box-shadow">
+<rect x="315.0" y="66" width="190" height="44" rx="6" fill="#0F2942"/>
+<text x="410" y="82" text-anchor="middle" dominant-baseline="central" class="label-white">Frontend UI</text>
+<text x="410" y="98" text-anchor="middle" dominant-baseline="central" class="label-white-sm">React + Vite SPA</text>
+</g>
+<rect x="350" y="578" width="120" height="22" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+<text x="410" y="589" text-anchor="middle" dominant-baseline="central" class="label-xs">Frontend UI</text>
+<line x1="705" y1="110" x2="705" y2="578" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,5"/>
+<g class="box-shadow">
+<rect x="610.0" y="66" width="190" height="44" rx="6" fill="#0F2942"/>
+<text x="705" y="82" text-anchor="middle" dominant-baseline="central" class="label-white">Backend API</text>
+<text x="705" y="98" text-anchor="middle" dominant-baseline="central" class="label-white-sm">Express Auth Controller</text>
+</g>
+<rect x="645" y="578" width="120" height="22" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+<text x="705" y="589" text-anchor="middle" dominant-baseline="central" class="label-xs">Backend API</text>
+<line x1="995" y1="110" x2="995" y2="578" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,5"/>
+<g class="box-shadow">
+<rect x="900.0" y="66" width="190" height="44" rx="6" fill="#0F2942"/>
+<text x="995" y="82" text-anchor="middle" dominant-baseline="central" class="label-white">Database</text>
+<text x="995" y="98" text-anchor="middle" dominant-baseline="central" class="label-white-sm">SQLite / PostgreSQL</text>
+</g>
+<rect x="935" y="578" width="120" height="22" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+<text x="995" y="589" text-anchor="middle" dominant-baseline="central" class="label-xs">Database</text>
+<rect x="46" y="286" width="1028" height="270" rx="4" fill="#F0FDFA" fill-opacity="0.48" stroke="#0D7490" stroke-width="1.6"/>
+<path d="M 46 286 L 100 286 L 100 300 L 90 308 L 46 308 Z" fill="#0D7490"/>
+<text x="70" y="297" text-anchor="middle" dominant-baseline="central" class="label-white-sm">alt</text>
+<text x="110" y="298" dominant-baseline="central" class="label-sm" font-weight="700" fill="#0D7490">[Valid Credentials &amp; Active Account]</text>
+<line x1="46" y1="442" x2="1074" y2="442" stroke="#0D7490" stroke-width="1.3" stroke-dasharray="6,4"/>
+<text x="60" y="456" dominant-baseline="central" class="label-sm" font-weight="700" fill="#B91C1C">[Invalid Email / Password Mismatch / Account Disabled]</text>
+<line x1="125" y1="144" x2="410" y2="144" class="edge" marker-end="url(#arrow)"/>
+<text x="267.5" y="136" text-anchor="middle" class="label-xs" font-weight="600">1. Enter email &amp; password, click &#x27;Sign In&#x27;</text>
+<path d="M 410 168 L 444 168 L 444 187 L 410 187" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<text x="450" y="177.5" dominant-baseline="central" class="label-xs" font-weight="600">2. Validate email &amp; password fields</text>
+<line x1="410" y1="212" x2="705" y2="212" class="edge" marker-end="url(#arrow)"/>
+<text x="557.5" y="204" text-anchor="middle" class="label-xs" font-weight="600">3. POST /api/auth/login { email, password }</text>
+<line x1="705" y1="244" x2="995" y2="244" class="edge" marker-end="url(#arrow)"/>
+<text x="850.0" y="236" text-anchor="middle" class="label-xs" font-weight="600">4. SELECT user (hash, role, active) BY email</text>
+<line x1="995" y1="272" x2="705" y2="272" class="edge-return" marker-end="url(#arrow-open)"/>
+<text x="850.0" y="264" text-anchor="middle" class="label-xs" font-weight="600">5. Return user record (or null)</text>
+<path d="M 705 318 L 739 318 L 739 337 L 705 337" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<text x="745" y="327.5" dominant-baseline="central" class="label-xs" font-weight="600">6. bcrypt.compare(pw, hash) == true</text>
+<path d="M 705 354 L 739 354 L 739 373 L 705 373" class="edge-teal" marker-end="url(#arrow-teal)"/>
+<text x="745" y="363.5" dominant-baseline="central" class="label-xs" font-weight="600">7. jwt.sign({ sub, role }, exp: &#x27;24h&#x27;)</text>
+<line x1="705" y1="398" x2="410" y2="398" class="edge-return" marker-end="url(#arrow-open)"/>
+<text x="557.5" y="390" text-anchor="middle" class="label-xs" font-weight="600">8. 200 OK { token, user: { id, fullName, role } }</text>
+<line x1="410" y1="426" x2="125" y2="426" class="edge-return" marker-end="url(#arrow-open)"/>
+<text x="267.5" y="418" text-anchor="middle" class="label-xs" font-weight="600">9. Store JWT &amp; open role dashboard</text>
+<line x1="705" y1="488" x2="410" y2="488" class="edge-return" marker-end="url(#arrow-open)"/>
+<text x="557.5" y="480" text-anchor="middle" class="label-xs" font-weight="600">10. 401 Unauthorized { error: &#x27;Invalid credentials&#x27; }</text>
+<line x1="410" y1="526" x2="125" y2="526" class="edge-return" marker-end="url(#arrow-open)"/>
+<text x="267.5" y="518" text-anchor="middle" class="label-xs" font-weight="600">11. Render inline auth error alert</text>
+</svg>

@@ -1,0 +1,90 @@
+# CivicPulse — Civic Utility & Road Hazard Dispatch Tracker
+
+**CivicPulse** is a full-stack Software Engineering project uniting **Part A (SRS, Context Diagram, DFD Level 0 & 1, UML Use Case, Class & Sequence Diagrams, 3-Tier & ER Architecture)** and **Part B (Live React + Node.js/Express + SQLite/PostgreSQL Web Application)** in strict 1-to-1 alignment.
+
+Citizens submit geo-tagged reports of potholes, broken streetlights, water main leaks, and road hazards; municipal dispatch officers consolidate spatial duplicates (within a 250 m Haversine radius) and assign available field crews; field technicians upload timestamped **BEFORE / AFTER** repair proof photos; and citizens verify closure or reopen disputed work.
+
+---
+
+## Project Structure
+
+```
+SE-Project/
+├── docs/                                # Part A: Full Report (PDF, HTML, MD) + 11 Vector SVG Diagrams
+│   ├── CivicPulse_Project_Report.pdf    # Exported 27-page print-ready PDF report
+│   ├── CivicPulse_Project_Report.md     # Editable Markdown source
+│   ├── CivicPulse_Project_Report.html   # Print-styled HTML version
+│   └── diagrams/                        # Figures 2.1 – 7.2 (vector SVGs)
+├── server/                              # Part B (Tier 2 & 3): Node.js 24 + Express REST API + SQLite/PostgreSQL
+│   ├── src/db/                          # Dual SQLite/PostgreSQL adapter, 7-table DDL & idempotent seed
+│   ├── src/routes/                      # 31 REST endpoints with JWT RBAC & Zod validation
+│   └── tests/api.test.js                # Automated end-to-end API & RBAC test suite
+├── client/                              # Part B (Tier 1): React 19 + Vite + Leaflet SPA
+│   └── src/pages/                       # Landing, Auth, Citizen, Dispatch, Field Tech & Admin dashboards
+├── render.yaml                          # One-click Render Blueprint (Web Service + Managed PostgreSQL)
+└── package.json                         # Root workspace scripts
+```
+
+---
+
+## Technology Stack
+
+| Tier | Technologies |
+|---|---|
+| **Presentation Tier (Frontend)** | React 19, Vite 6, Leaflet (OpenStreetMap), Lucide Icons, Responsive CSS (Native `<dialog>`, Container-Query Tables, `:user-invalid` Validation) |
+| **Application Tier (Backend)** | Node.js 24 LTS, Express.js, JWT (`jsonwebtoken`), `bcryptjs` (cost 10), Zod schema validation, Multer 2 (MIME & 5 MB upload guards) |
+| **Data Tier (Database)** | Built-in SQLite (`node:sqlite`) for zero-config local execution; PostgreSQL (`pg`) automatically enabled via `DATABASE_URL` in production |
+
+---
+
+## Local Setup & Run Instructions
+
+**Prerequisites:** Node.js `>= 22.5` (tested on Node `24.x`).
+
+```bash
+# 1. Install dependencies for both server and client
+npm run install:all
+
+# 2. Seed the local SQLite database with realistic districts, crews, users & incidents
+npm run seed
+
+# 3. Start backend (http://localhost:4000) and frontend dev server (http://localhost:5173)
+npm run dev
+```
+
+### Production Single-Server Run
+
+```bash
+npm run build
+npm start
+# Serves both the React SPA and REST API on http://localhost:4000
+```
+
+### Run Automated API & RBAC Verification Tests
+
+```bash
+npm run test:api
+```
+
+---
+
+## Pre-Populated Demo Credentials (Lalamusa, Pakistan)
+
+Matches **Appendix A** of `docs/CivicPulse_Project_Report.pdf`. You can also click any account inside the **Evaluator Quick-Login** panel on the Sign In screen:
+
+| Role | Full Name | Email | Password | What You Can Test Immediately |
+|---|---|---|---|---|
+| **Municipal Admin** | Sadia Chaudhry | `admin@civicpulse.pk` | `Admin@123` | SLA Analytics, Lalamusa District Zones CRUD, Field Crews CRUD, User Role & Crew Management |
+| **Dispatch Officer** | Bilal Gondal | `dispatch@civicpulse.pk` | `Dispatch@123` | Merge nearby GT Road Bus Stand duplicate potholes (`CP-2026-0001` & `CP-2026-0002`), Triage `CP-2026-0003`, Dispatch Crews |
+| **Field Technician** | Tariq Mahmood | `tech.roads@civicpulse.pk` | `Tech@123` | Assigned `CRW-ROAD-01` (`DO-2026-0002` `IN_PROGRESS` at Sabzi Mandi): upload `AFTER` proof & complete order |
+| **Field Technician** | Usman Warraich | `tech.elec@civicpulse.pk` | `Tech@123` | Assigned `CRW-ELEC-02` (`DO-2026-0001` `ASSIGNED` on Railway Road): accept, start repair, upload proofs |
+| **Citizen** | Ayesha Butt | `ayesha@example.pk` | `Citizen@123` | Confirm or Reopen `CP-2026-0006` (Fawara Chowk `PENDING_CONFIRMATION` with BEFORE/AFTER proofs); edit/delete `CP-2026-0001` |
+| **Citizen** | Hamza Cheema | `hamza@example.pk` | `Citizen@123` | Submit new geo-tagged Lalamusa reports; inspect verified closed report `CP-2026-0007` |
+
+---
+
+## Cloud Deployment (Render Free Tier)
+
+1. Push this repository to GitHub.
+2. In [Render](https://render.com), choose **New → Blueprint** and connect your GitHub repository.
+3. Render automatically reads `render.yaml`, provisions a free **PostgreSQL** database (`civicpulse-db`), runs `npm run install:all && npm run build`, auto-seeds the database on first startup, and exposes the live HTTPS URL.
