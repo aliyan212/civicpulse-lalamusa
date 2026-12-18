@@ -5,15 +5,30 @@ with inline vector SVGs, formal academic Cover Page, clean page breaks,
 and running headers/footers via Chromium headless PDF export.
 """
 
+import os
 import re
+import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 DOCS_DIR = Path(__file__).resolve().parent.parent
 MD_PATH = DOCS_DIR / "CivicPulse_Project_Report.md"
 HTML_PATH = DOCS_DIR / "CivicPulse_Project_Report.html"
 PDF_PATH = DOCS_DIR / "CivicPulse_Project_Report.pdf"
-CHROME = "/Applications/Helium.app/Contents/MacOS/Helium"
+# Browser used to print the HTML to PDF. Set CHROME=/path/to/browser to override.
+# If no browser is found, the script falls back to WeasyPrint (pip install weasyprint).
+CHROME_CANDIDATES = [
+    os.environ.get("CHROME", ""),
+    shutil.which("chromium") or "",
+    shutil.which("chromium-browser") or "",
+    shutil.which("google-chrome") or "",
+    shutil.which("google-chrome-stable") or "",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Chromium.app/Contents/MacOS/Chromium",
+    "/Applications/Helium.app/Contents/MacOS/Helium",
+]
+CHROME = next((c for c in CHROME_CANDIDATES if c and Path(c).exists()), "")
 
 
 def slugify(text: str) -> str:
@@ -171,7 +186,7 @@ def build_html() -> str:
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CivicPulse — Software Engineering Project Report (Part A)</title>
+<title>CivicPulse — Software Engineering Project Report</title>
 <style>
   @page {{
     size: A4 portrait;
@@ -183,13 +198,13 @@ def build_html() -> str:
       color: #64748B;
     }}
     @top-right {{
-      content: "Software Engineering Project Report (Part A)";
+      content: "Software Engineering Project Report";
       font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
       font-size: 8pt;
       color: #64748B;
     }}
     @bottom-left {{
-      content: "SRS · Context · DFD · Use Case · Class · Sequence · 3-Tier & ER Architecture";
+      content: "Requirements · Diagrams · Architecture · Testing";
       font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
       font-size: 7.5pt;
       color: #94A3B8;
@@ -229,7 +244,7 @@ def build_html() -> str:
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background: linear-gradient(155deg, #0F2942 0%, #10375C 60%, #0D7490 100%);
+    background: #10375C;
     color: #FFFFFF;
     page-break-after: always;
     position: relative;
@@ -283,7 +298,7 @@ def build_html() -> str:
     color: #0F172A;
     border-radius: 10px;
     padding: 18px 22px;
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+    
   }}
   .cover-meta-card h3 {{
     margin: 0 0 10px 0;
@@ -452,21 +467,20 @@ def build_html() -> str:
 <body>
   <section class="cover-page">
     <div>
-      <span class="cover-badge">Software Engineering Project Report · Part A</span>
+      <span class="cover-badge">Software Engineering Project Report</span>
       <div class="cover-hero">
         <h1 class="cover-title">CivicPulse</h1>
         <p class="cover-subtitle">Civic Utility &amp; Road Hazard Dispatch Tracker</p>
         <div class="cover-rule"></div>
         <p class="cover-summary">
-          Complete Software Requirements Specification (SRS), Context Diagram, Level 0 &amp; Level 1 Data Flow Diagrams,
-          UML Use Case Model &amp; Specifications, UML Class Diagram, End-to-End Sequence Diagrams,
-          3-Tier Server Architecture, Relational ER Schema, and REST API Specification.
+          Requirements, simple diagrams, how the system is built, and how it was tested.
+          Citizens report local problems, crews repair them with photo proof, and citizens confirm the result.
         </p>
       </div>
     </div>
 
     <div class="cover-meta-card">
-      <h3>Submission Metadata</h3>
+      <h3>Submission Details</h3>
       <table class="meta-grid">
         <tr><td>Project Name</td><td><strong>CivicPulse — Civic Utility &amp; Road Hazard Dispatch Tracker</strong></td></tr>
         <tr><td>Prepared By</td><td><code>[Your Name / Group Members]</code></td></tr>
@@ -475,13 +489,13 @@ def build_html() -> str:
         <tr><td>Instructor</td><td><code>[Instructor Name]</code></td></tr>
         <tr><td>Department &amp; Institution</td><td><code>[Department of Computer Science, University Name]</code></td></tr>
         <tr><td>Submission Date</td><td><code>[Submission Date]</code></td></tr>
-        <tr><td>Target Architecture</td><td>React 19 (Vite) · Node.js 24 + Express.js · SQLite (Dev) / PostgreSQL (Prod)</td></tr>
+        <tr><td>Built With</td><td>React 19 + Vite · Node.js + Express 4 · SQLite locally / PostgreSQL online</td></tr>
       </table>
     </div>
 
     <div class="cover-footer">
-      <span>Version 1.0 · Blueprint Aligned 1-to-1 with Part B Implementation</span>
-      <span>11 Vector Diagrams · 7 Core Tables · 31 REST Endpoints</span>
+      <span>Part A: requirements and design · Part B: working web app</span>
+      <span>11 diagrams · 7 database tables · 32 API endpoints</span>
     </div>
   </section>
 
@@ -498,15 +512,28 @@ def main():
     HTML_PATH.write_text(html, encoding="utf-8")
     print(f"Wrote {HTML_PATH.name} ({len(html):,} bytes)")
 
-    cmd = [
-        CHROME,
-        "--headless=new",
-        "--disable-gpu",
-        "--no-pdf-header-footer",
-        f"--print-to-pdf={PDF_PATH}",
-        HTML_PATH.as_uri(),
-    ]
-    subprocess.run(cmd, check=True)
+    if CHROME:
+        cmd = [
+            CHROME,
+            "--headless=new",
+            "--disable-gpu",
+            "--no-sandbox",
+            "--no-pdf-header-footer",
+            f"--print-to-pdf={PDF_PATH}",
+            HTML_PATH.as_uri(),
+        ]
+        subprocess.run(cmd, check=True)
+    else:
+        try:
+            from weasyprint import HTML
+        except ImportError:
+            sys.exit(
+                "No Chromium/Chrome browser found and WeasyPrint is not installed.\n"
+                "Install one of them, or set CHROME=/path/to/browser, then run again.\n"
+                "The HTML report was still written."
+            )
+        HTML(filename=str(HTML_PATH)).write_pdf(str(PDF_PATH))
+
     print(f"Exported {PDF_PATH.name} ({PDF_PATH.stat().st_size:,} bytes)")
 
 

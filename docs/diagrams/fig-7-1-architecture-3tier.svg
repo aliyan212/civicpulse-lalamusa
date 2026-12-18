@@ -1,136 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 520" width="1060" height="520" role="img">
-
-  <defs>
-    <style>
-      .title { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
-      .subtitle { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11px; font-weight: 500; fill: #475569; }
-      .h2 { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F2942; }
-      .label { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #0F172A; }
-      .label-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 500; fill: #1E293B; }
-      .label-xs { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.2px; font-weight: 500; fill: #334155; }
-      .label-white { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
-      .label-white-sm { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #E2E8F0; }
-      .mono { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9.8px; fill: #0F172A; }
-      .mono-sm { font-family: 'SFMono-Regular', 'Menlo', 'Consolas', monospace; font-size: 9px; fill: #334155; }
-      .stereo { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 9.5px; font-style: italic; font-weight: 600; fill: #0D7490; }
-      .badge { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-size: 8.5px; font-weight: 700; }
-      .edge { stroke: #334155; stroke-width: 1.5; fill: none; }
-      .edge-teal { stroke: #0D7490; stroke-width: 1.5; fill: none; }
-      .edge-dashed { stroke: #475569; stroke-width: 1.3; stroke-dasharray: 5,4; fill: none; }
-      .edge-return { stroke: #64748B; stroke-width: 1.3; stroke-dasharray: 5,3; fill: none; }
-      .box-shadow { filter: drop-shadow(0px 2px 3px rgba(15, 23, 42, 0.08)); }
-    </style>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
-    </marker>
-    <marker id="arrow-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D7490"/>
-    </marker>
-    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.5"/>
-    </marker>
-    <marker id="arrow-hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
-      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.5"/>
-    </marker>
-    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
-      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#0F2942" stroke="#0F2942" stroke-width="1"/>
-    </marker>
-    <marker id="diamond-hollow" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
-      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#FFFFFF" stroke="#0F2942" stroke-width="1.4"/>
-    </marker>
-    <marker id="crow-many" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto">
-      <path d="M 1 6 L 12 1 M 1 6 L 12 6 M 1 6 L 12 11 M 1 2 L 1 10" stroke="#334155" stroke-width="1.4" fill="none"/>
-    </marker>
-    <marker id="crow-one" viewBox="0 0 10 12" refX="8" refY="6" markerWidth="8" markerHeight="10" orient="auto">
-      <path d="M 4 1 L 4 11 M 8 1 L 8 11" stroke="#334155" stroke-width="1.4" fill="none"/>
-    </marker>
-  </defs>
-
-  <rect x="0" y="0" width="1060" height="520" fill="#FFFFFF" rx="8"/>
-<text x="530.0" y="25" text-anchor="middle" class="title">Figure 7.1 — CivicPulse 3-Tier Server, Database &amp; Deployment Architecture</text>
-<text x="530.0" y="43" text-anchor="middle" class="subtitle">Presentation Tier (React + Vite) ↔ Application Tier (Node.js + Express REST API) ↔ Data Tier (SQLite / PostgreSQL)</text>
-<rect x="30" y="72" width="290" height="365" rx="10" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
-<rect x="30" y="72" width="290" height="34" rx="10" fill="#1D4ED8"/>
-<rect x="30" y="96" width="290" height="10" fill="#1D4ED8"/>
-<text x="175" y="90" text-anchor="middle" dominant-baseline="central" class="label-white">TIER 1 — PRESENTATION (CLIENT)</text>
-<g class="box-shadow">
-<rect x="50" y="122" width="250" height="58" rx="5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
-<text x="175.0" y="144.0" text-anchor="middle" dominant-baseline="central" class="label">React 19 + Vite SPA</text>
-<text x="175.0" y="161.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Responsive Web UI (Desktop &amp; Mobile)</text>
-</g>
-<g class="box-shadow">
-<rect x="50" y="196" width="250" height="58" rx="5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
-<text x="175.0" y="218.0" text-anchor="middle" dominant-baseline="central" class="label">Leaflet Interactive Map</text>
-<text x="175.0" y="235.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Geo-Pin Picker, Zone Overlays &amp; OSM</text>
-</g>
-<g class="box-shadow">
-<rect x="50" y="270" width="250" height="58" rx="5" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
-<text x="175.0" y="292.0" text-anchor="middle" dominant-baseline="central" class="label">Role-Based Views &amp; Guards</text>
-<text x="175.0" y="309.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Citizen | Dispatch | Tech | Admin</text>
-</g>
-<g class="box-shadow">
-<rect x="50" y="344" width="250" height="74" rx="5" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="1.8"/>
-<text x="175.0" y="374.0" text-anchor="middle" dominant-baseline="central" class="label">Hosting: Render Static / Vercel</text>
-<text x="175.0" y="391.0" text-anchor="middle" dominant-baseline="central" class="label-xs">HTTPS CDN · SPA Fallback Routing</text>
-</g>
-<rect x="385" y="72" width="305" height="365" rx="10" fill="#F0FDFA" stroke="#0D7490" stroke-width="2"/>
-<rect x="385" y="72" width="305" height="34" rx="10" fill="#0D7490"/>
-<rect x="385" y="96" width="305" height="10" fill="#0D7490"/>
-<text x="537" y="90" text-anchor="middle" dominant-baseline="central" class="label-white">TIER 2 — APPLICATION (API SERVER)</text>
-<g class="box-shadow">
-<rect x="405" y="122" width="265" height="58" rx="5" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.8"/>
-<text x="537.5" y="144.0" text-anchor="middle" dominant-baseline="central" class="label">Node.js 24 + Express.js API</text>
-<text x="537.5" y="161.0" text-anchor="middle" dominant-baseline="central" class="label-xs">RESTful Controllers &amp; Zod Validation</text>
-</g>
-<g class="box-shadow">
-<rect x="405" y="196" width="265" height="58" rx="5" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.8"/>
-<text x="537.5" y="218.0" text-anchor="middle" dominant-baseline="central" class="label">Security &amp; RBAC Middleware</text>
-<text x="537.5" y="235.0" text-anchor="middle" dominant-baseline="central" class="label-xs">JWT Auth, bcrypt, CORS, Rate Limit</text>
-</g>
-<g class="box-shadow">
-<rect x="405" y="270" width="265" height="58" rx="5" fill="#FFFFFF" stroke="#0D7490" stroke-width="1.8"/>
-<text x="537.5" y="292.0" text-anchor="middle" dominant-baseline="central" class="label">Domain Services &amp; Uploads</text>
-<text x="537.5" y="309.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Haversine Dupe Check, Multer Proofs</text>
-</g>
-<g class="box-shadow">
-<rect x="405" y="344" width="265" height="74" rx="5" fill="#CCFBF1" stroke="#0D7490" stroke-width="1.8"/>
-<text x="537.5" y="374.0" text-anchor="middle" dominant-baseline="central" class="label">Hosting: Render / Railway Web</text>
-<text x="537.5" y="391.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Env Secrets · Health Check /api/health</text>
-</g>
-<rect x="755" y="72" width="275" height="365" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-width="2"/>
-<rect x="755" y="72" width="275" height="34" rx="10" fill="#B45309"/>
-<rect x="755" y="96" width="275" height="10" fill="#B45309"/>
-<text x="892" y="90" text-anchor="middle" dominant-baseline="central" class="label-white">TIER 3 — DATA &amp; STORAGE</text>
-<g class="box-shadow">
-<rect x="775" y="122" width="235" height="78" rx="5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
-<text x="892.5" y="154.0" text-anchor="middle" dominant-baseline="central" class="label">Relational Database Engine</text>
-<text x="892.5" y="171.0" text-anchor="middle" dominant-baseline="central" class="label-xs">PostgreSQL (Prod) / SQLite (Dev)</text>
-</g>
-<g class="box-shadow">
-<rect x="775" y="218" width="235" height="62" rx="5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
-<text x="892.5" y="242.0" text-anchor="middle" dominant-baseline="central" class="label">7 Normalized Tables + FK</text>
-<text x="892.5" y="259.0" text-anchor="middle" dominant-baseline="central" class="label-xs">ACID Transactions &amp; Indexes</text>
-</g>
-<g class="box-shadow">
-<rect x="775" y="298" width="235" height="52" rx="5" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
-<text x="892.5" y="317.0" text-anchor="middle" dominant-baseline="central" class="label">Proof Media Storage</text>
-<text x="892.5" y="334.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Local /uploads or Cloud Bucket</text>
-</g>
-<g class="box-shadow">
-<rect x="775" y="366" width="235" height="52" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
-<text x="892.5" y="385.0" text-anchor="middle" dominant-baseline="central" class="label">Managed DB: Neon / Render PG</text>
-<text x="892.5" y="402.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Automated Seed &amp; Migrations</text>
-</g>
-<line x1="320" y1="185" x2="385" y2="185" class="edge-teal" marker-end="url(#arrow-teal)" marker-start="url(#arrow-teal)"/>
-<rect x="332.0" y="153.0" width="40.0" height="18" rx="4" fill="#FFFFFF" stroke="#0D7490" stroke-width="0.9"/>
-<text x="352.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="label-xs">HTTPS</text>
-<rect x="323.6" y="199.0" width="56.8" height="18" rx="4" fill="#FFFFFF" stroke="#0D7490" stroke-width="0.9"/>
-<text x="352.0" y="208.0" text-anchor="middle" dominant-baseline="central" class="label-xs">JSON/JWT</text>
-<line x1="690" y1="185" x2="755" y2="185" class="edge" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<rect x="690.8" y="153.0" width="62.4" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="0.9"/>
-<text x="722.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="label-xs">SQL / TLS</text>
-<rect x="702.0" y="199.0" width="40.0" height="18" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="0.9"/>
-<text x="722.0" y="208.0" text-anchor="middle" dominant-baseline="central" class="label-xs">Pool</text>
-<rect x="30" y="456" width="1000" height="44" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-dasharray="5,3"/>
-<text x="530" y="478" text-anchor="middle" dominant-baseline="central" class="label-sm">External Integrations:  OpenStreetMap Tile Server (Client Map)  ·  Nominatim Reverse Geocoding  ·  SMTP / Webhook Notification Dispatcher (Async Alerts)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
+<marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
+</defs>
+<rect x="0" y="0" width="1100" height="690" fill="white"/>
+<text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 7.1 — How the parts fit together</text>
+<rect x="35" y="300" width="170" height="110" rx="10" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="120.0" y="348.95" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:#1e293b">Person</text>
+<text x="120.0" y="372.95" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;fill:#1e293b">in a browser</text>
+<rect x="265" y="255" width="265" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="397.5" y="326.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Browser</text>
+<text x="397.5" y="349.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">React 19 + Vite app</text>
+<text x="397.5" y="372.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">plain CSS</text>
+<text x="397.5" y="395.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Leaflet map</text>
+<rect x="600" y="255" width="265" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="732.5" y="326.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Server</text>
+<text x="732.5" y="349.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Node.js + Express 4 API</text>
+<text x="732.5" y="372.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">JWT login, Zod checks</text>
+<text x="732.5" y="395.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">photo upload (Multer)</text>
+<rect x="925" y="255" width="150" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="1000.0" y="326.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Database</text>
+<text x="1000.0" y="349.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">SQLite here,</text>
+<text x="1000.0" y="372.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">PostgreSQL</text>
+<text x="1000.0" y="395.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">on Render</text>
+<rect x="265" y="110" width="265" height="80" rx="10" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="397.5" y="144.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">OpenStreetMap</text>
+<text x="397.5" y="167.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">map tiles</text>
+<line x1="205" y1="355" x2="265" y2="355" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="235.0" y="341.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">uses</text>
+<line x1="397" y1="190" x2="397" y2="255" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="469.0" y="212.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">map tiles</text>
+<line x1="530" y1="330" x2="600" y2="330" stroke="#1e293b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="565.0" y="296.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">requests</text>
+<text x="565.0" y="317.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">(JSON)</text>
+<line x1="865" y1="330" x2="925" y2="330" stroke="#1e293b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="895.0" y="316.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">SQL</text>
+<rect x="265" y="520" width="810" height="105" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="670.0" y="566.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">On Render: one web service + one database</text>
+<text x="670.0" y="589.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Photos are saved as base64 text in the database (max 2.5 MB each)</text>
 </svg>
