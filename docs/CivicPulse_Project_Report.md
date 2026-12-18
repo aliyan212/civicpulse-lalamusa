@@ -56,7 +56,12 @@
    - 7.3 Relational Data Dictionary
    - 7.4 REST API Endpoints Specification
    - 7.5 Server Runtime, Database Engine & Cloud Hosting Plan
-8. [Appendix A: Pre-Populated Demo Credentials & Seed Data Matrix](#appendix-a-pre-populated-demo-credentials--seed-data-matrix)
+8. [Chapter 8: Software Testing](#chapter-8-software-testing)
+   - 8.1 Testing Scope & Strategy
+   - 8.2 Automated Integration & System Test Suite
+   - 8.3 Test Results & Requirements Traceability
+   - 8.4 Manual Acceptance Testing, Regression & Limitations
+9. [Appendix A: Pre-Populated Demo Credentials & Seed Data Matrix](#appendix-a-pre-populated-demo-credentials--seed-data-matrix)
 
 ---
 
@@ -91,6 +96,8 @@
 - **Table 5.2:** IncidentReport & DispatchOrder State Transition Rules
 - **Table 7.1:** Relational Data Dictionary (All 7 Core Tables)
 - **Table 7.2:** REST API Endpoints Specification (31 Endpoints)
+- **Table 8.1:** Testing Scope by Level
+- **Table 8.2:** Automated Integration & System Test Cases and Results
 - **Table A.1:** Pre-Populated Demo Credentials Matrix
 
 ---
@@ -468,6 +475,50 @@ Every endpoint below is prefixed by `/api` and enforced by Express JWT authentic
 | **Backend Server Runtime** | Node.js 24 LTS + Express.js 5 + Zod + Multer + `bcryptjs` + `jsonwebtoken` | Hosted as a Render Web Service (or Railway service) with `JWT_SECRET`, `DATABASE_URL`, and `CLIENT_ORIGIN` configured via environment variables. |
 | **Database Engine** | SQLite 3 (local zero-setup via `better-sqlite3`) / PostgreSQL 16 (cloud production on Neon or Render PostgreSQL) | Identical relational DDL and automated idempotent seed script (`server/src/db/seed.js`) ensuring 100% parity between local demo and live cloud deployment. |
 | **Version Control & CI** | GitHub Repository + `render.yaml` Blueprint | Clean monorepo (`client/`, `server/`, `docs/`) with root `README.md`, `.env.example`, and one-click Render blueprint deployment. |
+
+---
+
+## Chapter 8: Software Testing
+
+### 8.1 Testing Scope & Strategy
+
+Testing verifies that CivicPulse satisfies the functional requirements (`FR-01` – `FR-16`), non-functional requirements (`NFR-01` – `NFR-06`), and use cases (`UC-01` – `UC-06`) specified in Chapters 1 and 4. **Unit testing is out of scope for this project**, as directed for the course; individual functions and components are therefore not tested in isolation, and no unit-test framework is used. Testing is instead performed at the levels where complete, actor-visible behaviour can be observed, as summarised in **Table 8.1**. The full test plan, manual acceptance cases, and requirements traceability matrix are maintained in [TESTING.md](TESTING.md) alongside this report.
+
+#### Table 8.1 — Testing Scope by Level
+
+| Testing Level | In Scope? | What It Verifies in CivicPulse |
+|---|---|---|
+| **Unit Testing** | No — out of scope | Isolated functions or components (for example, the Haversine distance calculation alone). Explicitly excluded. |
+| **Integration Testing** | Yes | Express API, JWT/RBAC middleware, Zod validation, database adapter, seed data, and file-upload handling working together. |
+| **System Testing** | Yes | Complete end-to-end workflows across roles: report, duplicate merge, dispatch, proof upload, and citizen confirmation. |
+| **Acceptance / Black-Box Testing** | Yes | Behaviour visible to each actor (Guest, Citizen, Dispatch Officer, Field Technician, Municipal Admin), checked against `UC-01` – `UC-06` using the seeded demo accounts in Appendix A. |
+| **Regression Testing** | Yes | Re-running the automated suite after every change to confirm previously working workflows still pass. |
+
+### 8.2 Automated Integration & System Test Suite
+
+The automated suite in `server/tests/api.test.js` is an integration/system test suite, not a unit-test suite. Before running, it force-reseeds the database with the realistic Lalamusa dataset so every run starts from a known state, boots the real Express application on an ephemeral local port, and sends real HTTP requests authenticated with real JWTs obtained through the login endpoint for each role. Assertions check HTTP status codes and response bodies, exactly as the React client experiences them. The suite uses the Node.js built-in test runner (`node --test`) with `node:assert/strict`, so no additional test framework is required. It is executed from the repository root with the command `npm run test:api`, which delegates to the server package. Because the suite force-reseeds the database, it must not be run against a database whose data needs to be retained.
+
+### 8.3 Test Results & Requirements Traceability
+
+**Table 8.2** lists the five automated test blocks, the requirements and use cases each one traces to, and the expected and actual results. In the latest verified run on 2026-12-18 (Node 24, seeded SQLite database), the suite reported **5 passed and 0 failed**.
+
+#### Table 8.2 — Automated Integration & System Test Cases and Results
+
+| ID | Test Case | Traces To | Expected Result | Actual Result |
+|---|---|---|---|---|
+| **TC-01** | Health check and public Lalamusa endpoints without authentication | `FR-03`, `NFR-06` | `200` responses; health status `ok`; public summary contains the seeded reports and Lalamusa map pins | Pass |
+| **TC-02** | Authentication and RBAC boundaries: unauthenticated request, wrong password, citizen attempting admin and dispatch functions | `FR-02`, `NFR-01`, `UC-01` | `401` for unauthenticated and bad-login requests; `403` for both cross-role attempts | Pass |
+| **TC-03** | Citizen registration, geo-tagged incident creation near Kaira Chowk, duplicate warning, non-owner edit rejection, owner edit and delete | `FR-01`, `FR-04`, `FR-05`, `FR-09`, `UC-02` | `201` on registration and creation with a potential-duplicate flag within 250 m; `403` for the non-owner edit; owner edit and delete succeed | Pass |
+| **TC-04** | End-to-end lifecycle: duplicate merge, crew dispatch, start repair, completion blocked without AFTER proof, proof upload, completion, citizen confirmation | `FR-07`, `FR-09`, `FR-11`, `FR-13`, `FR-14`, `UC-03` – `UC-06` | Duplicate becomes `MERGED`; dispatch returns `201`; completion without proof is blocked with `400`; after proof upload the incident reaches `PENDING_CONFIRMATION` and citizen confirmation closes it | Pass |
+| **TC-05** | Municipal Admin analytics and district zone creation and deletion | `FR-15`, `FR-16` | Analytics returns `200` covering the seeded incidents; zone creation returns `201` and deletion returns `200` | Pass |
+
+Every functional requirement is covered by at least one automated test case or manual acceptance case. Requirements covered by manual acceptance testing only — notably queue filtering/search (`FR-08`), triage/rejection (`FR-10`), and parts of admin CRUD (`FR-15`) — are identified as such in the traceability matrix in [TESTING.md](TESTING.md), rather than being claimed as automated.
+
+### 8.4 Manual Acceptance Testing, Regression & Limitations
+
+Manual acceptance testing exercises the actor-visible behaviour that the API suite cannot observe: Leaflet map pinning with coordinate auto-fill, form validation messages, role dashboards, and responsive layout at mobile width. These black-box cases (`AT-01` – `AT-11`) are walked through with the seeded demo accounts in Appendix A and are listed in full in [TESTING.md](TESTING.md). Exit criteria for a change are that all five automated tests pass and the manual acceptance cases for any affected workflow have been re-checked. After any change to the server, `npm run test:api` is re-run as the regression check; a failure is fixed at its cause rather than by weakening the assertion, unless the requirement itself has changed.
+
+Known limitations are recorded honestly: unit testing is out of scope, so functions and React components are covered only through integration, system, and acceptance tests; there is no automated browser end-to-end or frontend component suite; performance testing against `NFR-02` has not been automated; and the automated suite runs against the default seeded database, with production PostgreSQL parity relying on the shared database adapter and identical DDL.
 
 ---
 

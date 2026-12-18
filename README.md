@@ -11,9 +11,10 @@ Citizens submit geo-tagged reports of potholes, broken streetlights, water main 
 ```
 SE-Project/
 ├── docs/                                # Part A: Full Report (PDF, HTML, MD) + 11 Vector SVG Diagrams
-│   ├── CivicPulse_Project_Report.pdf    # Exported 27-page print-ready PDF report
-│   ├── CivicPulse_Project_Report.md     # Editable Markdown source
+│   ├── CivicPulse_Project_Report.pdf    # Exported print-ready PDF report
+│   ├── CivicPulse_Project_Report.md     # Editable Markdown source (incl. Chapter 8: Software Testing)
 │   ├── CivicPulse_Project_Report.html   # Print-styled HTML version
+│   ├── TESTING.md                       # Test plan, test cases & requirements traceability
 │   └── diagrams/                        # Figures 2.1 – 7.2 (vector SVGs)
 ├── server/                              # Part B (Tier 2 & 3): Node.js 24 + Express REST API + SQLite/PostgreSQL
 │   ├── src/db/                          # Dual SQLite/PostgreSQL adapter, 7-table DDL & idempotent seed
@@ -60,11 +61,18 @@ npm start
 # Serves both the React SPA and REST API on http://localhost:4000
 ```
 
-### Run Automated API & RBAC Verification Tests
+### Testing
+
+**Unit testing is out of scope for this project**, as directed for the course. CivicPulse is tested at the integration, system, and acceptance/black-box levels instead — see [docs/TESTING.md](docs/TESTING.md) for the full test plan, test cases (`TC-01`–`TC-05` automated, `AT-01`–`AT-11` manual acceptance), and requirements traceability matrix, and Chapter 8 of the [project report](docs/CivicPulse_Project_Report.md#chapter-8-software-testing) for the summary.
+
+The automated suite (`server/tests/api.test.js`) is an integration/system suite: it force-reseeds the database, boots the real Express app on an ephemeral port, and drives complete role workflows over HTTP with real JWTs — public endpoints, RBAC rejection (401/403), citizen registration and incident ownership, the merge → dispatch → proof-guard → proof upload → citizen-confirm lifecycle, and admin analytics/zone management.
 
 ```bash
 npm run test:api
+# Latest verified run (2026-12-18, Node 24, seeded SQLite): 5 passed, 0 failed
 ```
+
+> **Caution:** the suite force-reseeds the database before running, so don't run it against a database whose data you want to keep. Re-run it after any server change as the regression check.
 
 ---
 
