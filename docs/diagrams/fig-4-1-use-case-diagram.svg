@@ -1,64 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="870" viewBox="0 0 1100 870" role="img">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
 <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
 </defs>
-<rect x="0" y="0" width="1100" height="720" fill="white"/>
+<rect x="0" y="0" width="1100" height="870" fill="white"/>
 <text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 4.1 — What each user can do</text>
-<rect x="305" y="100" width="490" height="520" rx="14" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
-<text x="550" y="140" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;fill:#115e59">CivicPulse</text>
-<ellipse cx="435" cy="220" rx="102" ry="50" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="435" y="215.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-01</text>
-<text x="435" y="237.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Sign in</text>
-<ellipse cx="435" cy="355" rx="102" ry="50" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="435" y="350.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-02</text>
-<text x="435" y="372.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Report a problem</text>
-<ellipse cx="435" cy="490" rx="102" ry="50" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="435" y="485.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-06</text>
-<text x="435" y="507.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Confirm or reopen</text>
-<ellipse cx="670" cy="220" rx="102" ry="50" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="670" y="215.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-03</text>
-<text x="670" y="237.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Merge duplicates</text>
-<ellipse cx="670" cy="355" rx="102" ry="50" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="670" y="350.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-04</text>
-<text x="670" y="372.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Assign a crew</text>
-<ellipse cx="670" cy="490" rx="102" ry="50" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="670" y="474.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-05</text>
-<text x="670" y="496.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Upload proof,</text>
-<text x="670" y="518.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">finish repair</text>
-<circle cx="140" cy="317" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
-<line x1="140" y1="334" x2="140" y2="376" stroke="#1e293b" stroke-width="2"/>
-<line x1="114" y1="350" x2="166" y2="350" stroke="#1e293b" stroke-width="2"/>
-<line x1="140" y1="376" x2="116" y2="418" stroke="#1e293b" stroke-width="2"/>
-<line x1="140" y1="376" x2="164" y2="418" stroke="#1e293b" stroke-width="2"/>
-<text x="140" y="448" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Citizen</text>
-<circle cx="950" cy="142" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
-<line x1="950" y1="159" x2="950" y2="201" stroke="#1e293b" stroke-width="2"/>
-<line x1="924" y1="175" x2="976" y2="175" stroke="#1e293b" stroke-width="2"/>
-<line x1="950" y1="201" x2="926" y2="243" stroke="#1e293b" stroke-width="2"/>
-<line x1="950" y1="201" x2="974" y2="243" stroke="#1e293b" stroke-width="2"/>
-<text x="950" y="273" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Dispatch</text>
-<text x="950" y="295" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Officer</text>
-<circle cx="950" cy="332" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
-<line x1="950" y1="349" x2="950" y2="391" stroke="#1e293b" stroke-width="2"/>
-<line x1="924" y1="365" x2="976" y2="365" stroke="#1e293b" stroke-width="2"/>
-<line x1="950" y1="391" x2="926" y2="433" stroke="#1e293b" stroke-width="2"/>
-<line x1="950" y1="391" x2="974" y2="433" stroke="#1e293b" stroke-width="2"/>
-<text x="950" y="463" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Field</text>
-<text x="950" y="485" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Technician</text>
-<circle cx="950" cy="522" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
-<line x1="950" y1="539" x2="950" y2="581" stroke="#1e293b" stroke-width="2"/>
-<line x1="924" y1="555" x2="976" y2="555" stroke="#1e293b" stroke-width="2"/>
-<line x1="950" y1="581" x2="926" y2="623" stroke="#1e293b" stroke-width="2"/>
-<line x1="950" y1="581" x2="974" y2="623" stroke="#1e293b" stroke-width="2"/>
-<text x="950" y="653" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Municipal</text>
-<text x="950" y="675" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Admin</text>
-<line x1="175" y1="345" x2="333" y2="220" stroke="#94a3b8" stroke-width="2"/>
-<line x1="175" y1="360" x2="333" y2="355" stroke="#94a3b8" stroke-width="2"/>
-<line x1="175" y1="380" x2="333" y2="490" stroke="#94a3b8" stroke-width="2"/>
-<line x1="915" y1="190" x2="772" y2="220" stroke="#94a3b8" stroke-width="2"/>
-<line x1="915" y1="210" x2="772" y2="355" stroke="#94a3b8" stroke-width="2"/>
-<line x1="915" y1="380" x2="772" y2="490" stroke="#94a3b8" stroke-width="2"/>
-<text x="550" y="665" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">Everyone signs in first (UC-01). The Municipal Admin manages</text>
-<text x="550" y="688" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">zones, crews and users, and sees statistics (FR-15, FR-16).</text>
+<rect x="305" y="95" width="490" height="700" rx="14" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
+<text x="550" y="132" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;fill:#115e59">CivicPulse</text>
+<ellipse cx="550" cy="195" rx="105" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="550" y="190.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-01</text>
+<text x="550" y="211.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Sign in</text>
+<ellipse cx="435" cy="310" rx="102" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="435" y="305.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-02</text>
+<text x="435" y="326.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Report a problem</text>
+<ellipse cx="670" cy="310" rx="102" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="670" y="305.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-03</text>
+<text x="670" y="326.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Merge duplicates</text>
+<ellipse cx="435" cy="425" rx="102" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="435" y="420.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-06</text>
+<text x="435" y="441.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Confirm or reopen</text>
+<ellipse cx="670" cy="425" rx="102" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="670" y="420.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-04</text>
+<text x="670" y="441.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Assign a crew</text>
+<ellipse cx="435" cy="540" rx="102" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="435" y="525.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-08</text>
+<text x="435" y="546.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">View public map,</text>
+<text x="435" y="567.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">register</text>
+<ellipse cx="670" cy="540" rx="102" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="670" y="525.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-05</text>
+<text x="670" y="546.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Upload proof,</text>
+<text x="670" y="567.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">finish repair</text>
+<ellipse cx="550" cy="665" rx="140" ry="46" fill="white" stroke="#0f766e" stroke-width="2"/>
+<text x="550" y="650.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:bold;fill:#1e293b">UC-07</text>
+<text x="550" y="671.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">Manage zones, crews,</text>
+<text x="550" y="692.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">users and statistics</text>
+<circle cx="140" cy="497" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
+<line x1="140" y1="514" x2="140" y2="556" stroke="#1e293b" stroke-width="2"/>
+<line x1="114" y1="530" x2="166" y2="530" stroke="#1e293b" stroke-width="2"/>
+<line x1="140" y1="556" x2="116" y2="598" stroke="#1e293b" stroke-width="2"/>
+<line x1="140" y1="556" x2="164" y2="598" stroke="#1e293b" stroke-width="2"/>
+<text x="140" y="628" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Guest</text>
+<circle cx="140" cy="237" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
+<line x1="140" y1="254" x2="140" y2="296" stroke="#1e293b" stroke-width="2"/>
+<line x1="114" y1="270" x2="166" y2="270" stroke="#1e293b" stroke-width="2"/>
+<line x1="140" y1="296" x2="116" y2="338" stroke="#1e293b" stroke-width="2"/>
+<line x1="140" y1="296" x2="164" y2="338" stroke="#1e293b" stroke-width="2"/>
+<text x="140" y="368" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Citizen</text>
+<circle cx="950" cy="237" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
+<line x1="950" y1="254" x2="950" y2="296" stroke="#1e293b" stroke-width="2"/>
+<line x1="924" y1="270" x2="976" y2="270" stroke="#1e293b" stroke-width="2"/>
+<line x1="950" y1="296" x2="926" y2="338" stroke="#1e293b" stroke-width="2"/>
+<line x1="950" y1="296" x2="974" y2="338" stroke="#1e293b" stroke-width="2"/>
+<text x="950" y="368" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Dispatch</text>
+<text x="950" y="390" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Officer</text>
+<circle cx="950" cy="467" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
+<line x1="950" y1="484" x2="950" y2="526" stroke="#1e293b" stroke-width="2"/>
+<line x1="924" y1="500" x2="976" y2="500" stroke="#1e293b" stroke-width="2"/>
+<line x1="950" y1="526" x2="926" y2="568" stroke="#1e293b" stroke-width="2"/>
+<line x1="950" y1="526" x2="974" y2="568" stroke="#1e293b" stroke-width="2"/>
+<text x="950" y="598" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Field</text>
+<text x="950" y="620" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Technician</text>
+<circle cx="950" cy="657" r="17" fill="white" stroke="#1e293b" stroke-width="2.5"/>
+<line x1="950" y1="674" x2="950" y2="716" stroke="#1e293b" stroke-width="2"/>
+<line x1="924" y1="690" x2="976" y2="690" stroke="#1e293b" stroke-width="2"/>
+<line x1="950" y1="716" x2="926" y2="758" stroke="#1e293b" stroke-width="2"/>
+<line x1="950" y1="716" x2="974" y2="758" stroke="#1e293b" stroke-width="2"/>
+<text x="950" y="788" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Municipal</text>
+<text x="950" y="810" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Admin</text>
+<line x1="175" y1="540" x2="333" y2="540" stroke="#94a3b8" stroke-width="2"/>
+<line x1="175" y1="270" x2="445" y2="195" stroke="#94a3b8" stroke-width="2"/>
+<line x1="175" y1="295" x2="333" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<line x1="175" y1="330" x2="333" y2="425" stroke="#94a3b8" stroke-width="2"/>
+<line x1="915" y1="270" x2="655" y2="195" stroke="#94a3b8" stroke-width="2"/>
+<line x1="915" y1="290" x2="772" y2="310" stroke="#94a3b8" stroke-width="2"/>
+<line x1="915" y1="320" x2="772" y2="425" stroke="#94a3b8" stroke-width="2"/>
+<line x1="915" y1="500" x2="772" y2="540" stroke="#94a3b8" stroke-width="2"/>
+<line x1="915" y1="680" x2="690" y2="665" stroke="#94a3b8" stroke-width="2"/>
+<path d="M915 485 L845 485 L845 210 L655 200" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<path d="M915 660 L820 660 L820 180 L655 185" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="550" y="840" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">Guest does not sign in. Everyone else signs in first (UC-01).</text>
 </svg>

@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="710" viewBox="0 0 1100 710" role="img">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
 <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
 </defs>
-<rect x="0" y="0" width="1100" height="690" fill="white"/>
+<rect x="0" y="0" width="1100" height="710" fill="white"/>
 <text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 7.1 — How the parts fit together</text>
 <rect x="35" y="300" width="170" height="110" rx="10" fill="white" stroke="#0f766e" stroke-width="2"/>
-<text x="120.0" y="348.95" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:#1e293b">Person</text>
-<text x="120.0" y="372.95" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:normal;fill:#1e293b">in a browser</text>
+<text x="120.0" y="360.95" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:#1e293b">User</text>
 <rect x="265" y="255" width="265" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="397.5" y="326.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Browser</text>
 <text x="397.5" y="349.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">React 19 + Vite app</text>
@@ -20,22 +19,26 @@
 <text x="732.5" y="395.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">photo upload (Multer)</text>
 <rect x="925" y="255" width="150" height="200" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="1000.0" y="326.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Database</text>
-<text x="1000.0" y="349.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">SQLite here,</text>
+<text x="1000.0" y="349.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">SQLite locally,</text>
 <text x="1000.0" y="372.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">PostgreSQL</text>
 <text x="1000.0" y="395.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">on Render</text>
 <rect x="265" y="110" width="265" height="80" rx="10" fill="white" stroke="#0f766e" stroke-width="2"/>
 <text x="397.5" y="144.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">OpenStreetMap</text>
 <text x="397.5" y="167.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">map tiles</text>
 <line x1="205" y1="355" x2="265" y2="355" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="235.0" y="341.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">uses</text>
 <line x1="397" y1="190" x2="397" y2="255" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="469.0" y="212.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">map tiles</text>
 <line x1="530" y1="330" x2="600" y2="330" stroke="#1e293b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
-<text x="565.0" y="296.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">requests</text>
-<text x="565.0" y="317.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">(JSON)</text>
 <line x1="865" y1="330" x2="925" y2="330" stroke="#1e293b" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
-<text x="895.0" y="316.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">SQL</text>
-<rect x="265" y="520" width="810" height="105" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
-<text x="670.0" y="566.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">On Render: one web service + one database</text>
-<text x="670.0" y="589.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Photos are saved as base64 text in the database (max 2.5 MB each)</text>
+<rect x="211" y="316" width="48" height="28" fill="white"/>
+<text x="235" y="335.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">uses</text>
+<rect x="427" y="208" width="56" height="28" fill="white"/>
+<text x="455" y="227.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">tiles</text>
+<rect x="541" y="286" width="48" height="28" fill="white"/>
+<text x="565" y="305.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">JSON</text>
+<rect x="875" y="291" width="39" height="28" fill="white"/>
+<text x="895" y="310.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">SQL</text>
+<rect x="265" y="520" width="810" height="130" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="670.0" y="567.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">On Render: one web service + one database</text>
+<text x="670.0" y="590.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">The server also serves the built React app in production.</text>
+<text x="670.0" y="613.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Photos are saved as base64 text in the database (max 2.5 MB each).</text>
 </svg>

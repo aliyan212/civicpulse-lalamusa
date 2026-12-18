@@ -1,37 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="740" viewBox="0 0 1100 740" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="724" viewBox="0 0 1100 724" role="img">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
 <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
 </defs>
-<rect x="0" y="0" width="1100" height="740" fill="white"/>
+<rect x="0" y="0" width="1100" height="724" fill="white"/>
 <text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 6.2 — Reporting a problem</text>
 <rect x="45.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="140.0" y="129.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Citizen</text>
-<line x1="140.0" y1="158" x2="140.0" y2="705" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="140.0" y1="158" x2="140.0" y2="689" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="318.3333333333333" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="413.3333333333333" y="118.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">React app</text>
 <text x="413.3333333333333" y="141.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">(browser)</text>
-<line x1="413.3333333333333" y1="158" x2="413.3333333333333" y2="705" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="413.3333333333333" y1="158" x2="413.3333333333333" y2="689" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="591.6666666666666" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="686.6666666666666" y="129.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Express API</text>
-<line x1="686.6666666666666" y1="158" x2="686.6666666666666" y2="705" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="686.6666666666666" y1="158" x2="686.6666666666666" y2="689" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="865.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="960.0" y="129.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Database</text>
-<line x1="960.0" y1="158" x2="960.0" y2="705" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="960.0" y1="158" x2="960.0" y2="689" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <line x1="140.0" y1="215" x2="413.3333333333333" y2="215" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="276.66666666666663" y="205.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1. Pin location, add photo</text>
-<line x1="413.3333333333333" y1="277" x2="686.6666666666666" y2="277" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="550.0" y="267.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">2. Send the report</text>
-<path d="M686.6666666666666 339 L741.6666666666666 339 L741.6666666666666 369 L686.6666666666666 369" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="754.6666666666666" y="361" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check the details are valid</text>
-<line x1="686.6666666666666" y1="401" x2="960.0" y2="401" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="823.3333333333333" y="391.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">4. Look for duplicates within 250 m</text>
-<line x1="960.0" y1="463" x2="686.6666666666666" y2="463" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="823.3333333333333" y="453.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Possible duplicates</text>
-<line x1="686.6666666666666" y1="525" x2="960.0" y2="525" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="823.3333333333333" y="515.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Save report (SUBMITTED)</text>
-<line x1="686.6666666666666" y1="587" x2="413.3333333333333" y2="587" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="550.0" y="577.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">7. Saved report and tracking code</text>
-<line x1="413.3333333333333" y1="649" x2="140.0" y2="649" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="276.66666666666663" y="639.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">8. Show tracking code</text>
+<text x="276.66666666666663" y="202.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1. Pin location, fill form, add photo</text>
+<line x1="413.3333333333333" y1="273" x2="686.6666666666666" y2="273" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="550.0" y="260.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">2. Send report with token</text>
+<path d="M686.6666666666666 331 L741.6666666666666 331 L741.6666666666666 361 L686.6666666666666 361" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="754.6666666666666" y="351.25" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check token and input are valid</text>
+<line x1="686.6666666666666" y1="389" x2="960.0" y2="389" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="823.3333333333333" y="376.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">4. Find zone, look for duplicates</text>
+<line x1="960.0" y1="447" x2="686.6666666666666" y2="447" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
+<text x="823.3333333333333" y="434.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Zone, possible duplicates (250 m)</text>
+<line x1="686.6666666666666" y1="505" x2="960.0" y2="505" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="823.3333333333333" y="492.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Save report (SUBMITTED) and history</text>
+<line x1="686.6666666666666" y1="563" x2="413.3333333333333" y2="563" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
+<text x="550.0" y="550.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">7. Tracking code and duplicate warning</text>
+<line x1="413.3333333333333" y1="621" x2="140.0" y2="621" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
+<text x="276.66666666666663" y="608.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">8. Show tracking code</text>
 </svg>

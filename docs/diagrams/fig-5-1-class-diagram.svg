@@ -1,72 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="820" viewBox="0 0 1100 820" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850" role="img">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
 <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
 </defs>
-<rect x="0" y="0" width="1100" height="820" fill="white"/>
+<rect x="0" y="0" width="1100" height="850" fill="white"/>
 <text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 5.1 — The 7 kinds of saved data</text>
-<rect x="35" y="105" width="300" height="160" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M35 147 L35 113 Q35 105 43 105 L327 105 Q335 105 335 113 L335 147 Z" fill="#0f766e"/>
-<text x="185.0" y="134" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">users</text>
-<text x="51" y="167" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="51" y="194" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">name</text>
-<text x="51" y="221" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">role</text>
-<text x="51" y="248" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">crew_id (if technician)</text>
-<rect x="400" y="105" width="300" height="160" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M400 147 L400 113 Q400 105 408 105 L692 105 Q700 105 700 113 L700 147 Z" fill="#0f766e"/>
-<text x="550.0" y="134" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">district_zones</text>
-<text x="416" y="167" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="416" y="194" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">zone_code</text>
-<text x="416" y="221" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">name</text>
-<text x="416" y="248" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">sla_hours</text>
-<rect x="765" y="105" width="300" height="187" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M765 147 L765 113 Q765 105 773 105 L1057 105 Q1065 105 1065 113 L1065 147 Z" fill="#0f766e"/>
-<text x="915.0" y="134" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">field_crews</text>
-<text x="781" y="167" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="781" y="194" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">crew_code</text>
-<text x="781" y="221" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">name</text>
-<text x="781" y="248" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">status</text>
-<text x="781" y="275" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">zone_id</text>
-<rect x="35" y="365" width="360" height="187" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M35 407 L35 373 Q35 365 43 365 L387 365 Q395 365 395 373 L395 407 Z" fill="#0f766e"/>
-<text x="215.0" y="394" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">incident_reports</text>
-<text x="51" y="427" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="51" y="454" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">tracking_code</text>
-<text x="51" y="481" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">title, category, severity</text>
-<text x="51" y="508" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">status</text>
-<text x="51" y="535" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">reporter_id, zone_id</text>
-<rect x="640" y="365" width="360" height="160" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M640 407 L640 373 Q640 365 648 365 L992 365 Q1000 365 1000 373 L1000 407 Z" fill="#0f766e"/>
-<text x="820.0" y="394" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">dispatch_orders</text>
-<text x="656" y="427" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="656" y="454" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">order_code</text>
-<text x="656" y="481" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">status, priority</text>
-<text x="656" y="508" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">incident_id, crew_id</text>
-<rect x="640" y="590" width="360" height="133" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M640 632 L640 598 Q640 590 648 590 L992 590 Q1000 590 1000 598 L1000 632 Z" fill="#0f766e"/>
-<text x="820.0" y="619" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">resolution_proofs</text>
-<text x="656" y="652" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="656" y="679" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">proof_type (BEFORE/AFTER)</text>
-<text x="656" y="706" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">dispatch_order_id</text>
-<rect x="35" y="590" width="360" height="133" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
-<path d="M35 632 L35 598 Q35 590 43 590 L387 590 Q395 590 395 598 L395 632 Z" fill="#0f766e"/>
-<text x="215.0" y="619" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">status_history</text>
-<text x="51" y="652" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
-<text x="51" y="679" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">from_status, to_status</text>
-<text x="51" y="706" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">incident_id</text>
-<line x1="150" y1="265" x2="150" y2="365" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="202.0" y="285.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
-<line x1="470" y1="265" x2="340" y2="365" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="475.0" y="285.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
-<line x1="700" y1="190" x2="765" y2="190" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="732.5" y="178.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
-<line x1="915" y1="292" x2="880" y2="365" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="955.5" y="304.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
-<line x1="395" y1="450" x2="640" y2="450" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="517.5" y="438.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
-<line x1="760" y1="525" x2="760" y2="590" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="812.0" y="541.5" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
-<line x1="160" y1="552" x2="160" y2="590" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="212.0" y="563.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
+<rect x="35" y="120" width="300" height="160" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M35 162 L35 128 Q35 120 43 120 L327 120 Q335 120 335 128 L335 162 Z" fill="#0f766e"/>
+<text x="185.0" y="149" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">users</text>
+<text x="51" y="182" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="51" y="209" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">name</text>
+<text x="51" y="236" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">role</text>
+<text x="51" y="263" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">crew_id (if technician)</text>
+<rect x="400" y="120" width="300" height="160" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M400 162 L400 128 Q400 120 408 120 L692 120 Q700 120 700 128 L700 162 Z" fill="#0f766e"/>
+<text x="550.0" y="149" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">district_zones</text>
+<text x="416" y="182" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="416" y="209" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">zone_code</text>
+<text x="416" y="236" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">name</text>
+<text x="416" y="263" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">sla_hours</text>
+<rect x="765" y="120" width="300" height="187" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M765 162 L765 128 Q765 120 773 120 L1057 120 Q1065 120 1065 128 L1065 162 Z" fill="#0f766e"/>
+<text x="915.0" y="149" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">field_crews</text>
+<text x="781" y="182" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="781" y="209" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">crew_code</text>
+<text x="781" y="236" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">name</text>
+<text x="781" y="263" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">status</text>
+<text x="781" y="290" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">zone_id</text>
+<rect x="35" y="390" width="360" height="187" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M35 432 L35 398 Q35 390 43 390 L387 390 Q395 390 395 398 L395 432 Z" fill="#0f766e"/>
+<text x="215.0" y="419" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">incident_reports</text>
+<text x="51" y="452" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="51" y="479" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">tracking_code</text>
+<text x="51" y="506" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">title, category, severity</text>
+<text x="51" y="533" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">status</text>
+<text x="51" y="560" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">reporter_id, zone_id</text>
+<rect x="640" y="390" width="360" height="160" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M640 432 L640 398 Q640 390 648 390 L992 390 Q1000 390 1000 398 L1000 432 Z" fill="#0f766e"/>
+<text x="820.0" y="419" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">dispatch_orders</text>
+<text x="656" y="452" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="656" y="479" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">order_code</text>
+<text x="656" y="506" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">status, priority</text>
+<text x="656" y="533" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">incident_id, crew_id</text>
+<rect x="640" y="620" width="360" height="133" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M640 662 L640 628 Q640 620 648 620 L992 620 Q1000 620 1000 628 L1000 662 Z" fill="#0f766e"/>
+<text x="820.0" y="649" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">resolution_proofs</text>
+<text x="656" y="682" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="656" y="709" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">proof_type (BEFORE/AFTER)</text>
+<text x="656" y="736" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">dispatch_order_id</text>
+<rect x="35" y="620" width="360" height="133" rx="8" fill="white" stroke="#0f766e" stroke-width="2"/>
+<path d="M35 662 L35 628 Q35 620 43 620 L387 620 Q395 620 395 628 L395 662 Z" fill="#0f766e"/>
+<text x="215.0" y="649" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:17px;font-weight:bold;fill:white">status_history</text>
+<text x="51" y="682" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">id</text>
+<text x="51" y="709" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">from_status, to_status</text>
+<text x="51" y="736" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">incident_id</text>
+<path d="M915 120 L915 88 L185 88 L185 120" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="150" y1="280" x2="150" y2="390" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="470" y1="280" x2="340" y2="390" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="700" y1="205" x2="765" y2="205" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="915" y1="307" x2="880" y2="390" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="395" y1="475" x2="640" y2="475" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="760" y1="550" x2="760" y2="620" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="160" y1="577" x2="160" y2="620" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="404" y="74" width="291" height="28" fill="white"/>
+<text x="550" y="93.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 crew : many technicians (users)</text>
+<rect x="174" y="321" width="81" height="28" fill="white"/>
+<text x="215" y="340.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
+<rect x="414" y="308" width="81" height="28" fill="white"/>
+<text x="455" y="327.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
+<rect x="700" y="164" width="64" height="28" fill="white"/>
+<text x="732" y="183.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1:many</text>
+<rect x="909" y="334" width="81" height="28" fill="white"/>
+<text x="950" y="353.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
+<rect x="476" y="438" width="81" height="28" fill="white"/>
+<text x="517" y="457.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
+<rect x="784" y="571" width="81" height="28" fill="white"/>
+<text x="825" y="590.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
+<rect x="184" y="584" width="81" height="28" fill="white"/>
+<text x="225" y="603.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
 <text x="550" y="790" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#64748b">Each box is one database table. Arrows go from the one to the many.</text>
+<text x="550" y="816" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">Users also link to orders (dispatcher), proofs (uploader) and history — see Figure 7.2.</text>
 </svg>

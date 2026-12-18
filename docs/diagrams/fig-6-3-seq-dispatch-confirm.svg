@@ -1,46 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="860" viewBox="0 0 1100 860" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="962" viewBox="0 0 1100 962" role="img">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
 <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
 </defs>
-<rect x="0" y="0" width="1100" height="860" fill="white"/>
+<rect x="0" y="0" width="1100" height="962" fill="white"/>
 <text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 6.3 — Assigning a crew and finishing the repair</text>
 <rect x="45.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="140.0" y="118.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Dispatch</text>
 <text x="140.0" y="141.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Officer</text>
-<line x1="140.0" y1="158" x2="140.0" y2="825" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="140.0" y1="158" x2="140.0" y2="927" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="250.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="345.0" y="118.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">React app</text>
 <text x="345.0" y="141.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">(browser)</text>
-<line x1="345.0" y1="158" x2="345.0" y2="825" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="345.0" y1="158" x2="345.0" y2="927" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="455.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="550.0" y="129.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Express API</text>
-<line x1="550.0" y1="158" x2="550.0" y2="825" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="550.0" y1="158" x2="550.0" y2="927" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="660.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="755.0" y="129.6" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Database</text>
-<line x1="755.0" y1="158" x2="755.0" y2="825" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="755.0" y1="158" x2="755.0" y2="927" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <rect x="865.0" y="90" width="190" height="68" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
 <text x="960.0" y="118.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:bold;fill:#1e293b">Field</text>
 <text x="960.0" y="141.1" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:normal;fill:#1e293b">Technician</text>
-<line x1="960.0" y1="158" x2="960.0" y2="825" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="960.0" y1="158" x2="960.0" y2="927" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
 <line x1="140.0" y1="215" x2="345.0" y2="215" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="242.5" y="205.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1. Choose a crew</text>
-<line x1="345.0" y1="277" x2="550.0" y2="277" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="447.5" y="267.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">2. Send assignment</text>
-<line x1="550.0" y1="339" x2="755.0" y2="339" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="652.5" y="329.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check crew is free</text>
-<line x1="755.0" y1="401" x2="550.0" y2="401" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="652.5" y="391.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">4. Crew is available</text>
-<line x1="550.0" y1="463" x2="755.0" y2="463" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="652.5" y="453.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Save order (ASSIGNED)</text>
-<line x1="960.0" y1="525" x2="345.0" y2="525" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="652.5" y="515.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Upload AFTER photo</text>
-<line x1="345.0" y1="587" x2="550.0" y2="587" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="447.5" y="577.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">7. Send photo and finish request</text>
-<line x1="550.0" y1="649" x2="755.0" y2="649" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="652.5" y="639.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">8. Check AFTER photo exists</text>
-<line x1="550.0" y1="711" x2="755.0" y2="711" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="652.5" y="701.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">9. Order COMPLETED</text>
-<line x1="550.0" y1="773" x2="345.0" y2="773" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="447.5" y="763.0" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">10. Citizen must confirm</text>
+<text x="242.5" y="202.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1. Choose crew and priority</text>
+<line x1="345.0" y1="269" x2="550.0" y2="269" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="447.5" y="256.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">2. Send assignment</text>
+<line x1="550.0" y1="323" x2="755.0" y2="323" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="652.5" y="310.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check report and crew are free</text>
+<line x1="755.0" y1="377" x2="550.0" y2="377" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
+<text x="652.5" y="364.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">4. Crew is available</text>
+<line x1="550.0" y1="431" x2="755.0" y2="431" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="652.5" y="418.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Save order (ASSIGNED)</text>
+<line x1="550.0" y1="485" x2="345.0" y2="485" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
+<text x="447.5" y="472.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Assignment saved</text>
+<line x1="960.0" y1="539" x2="345.0" y2="539" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="652.5" y="526.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">7. Accept, start, upload proof photos</text>
+<line x1="345.0" y1="593" x2="550.0" y2="593" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="447.5" y="580.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">8. Send proof photo</text>
+<line x1="550.0" y1="647" x2="755.0" y2="647" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="652.5" y="634.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">9. Save proof photo</text>
+<line x1="960.0" y1="701" x2="345.0" y2="701" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="652.5" y="688.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">10. Mark repair finished</text>
+<line x1="345.0" y1="755" x2="550.0" y2="755" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="447.5" y="742.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">11. Send finish request</text>
+<line x1="550.0" y1="809" x2="755.0" y2="809" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="652.5" y="796.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">12. Check AFTER photo, complete</text>
+<line x1="550.0" y1="863" x2="345.0" y2="863" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
+<text x="447.5" y="850.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">13. Done — citizen must confirm</text>
 </svg>

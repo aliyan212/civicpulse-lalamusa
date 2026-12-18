@@ -176,7 +176,7 @@ A data flow diagram (DFD) shows how data moves through the system. Level 0 shows
 
 ### 3.1 DFD Level 0: the main parts
 
-CivicPulse has six main processes and seven data stores. Each data store is one database table (D1 to D7, explained in Chapter 7).
+CivicPulse has six main processes and seven data stores. Each data store is one database table (D1 to D7, explained in Chapter 7). Every arrow in Figure 3.1 goes to the correct store; a few links that would cross the whole diagram are listed in the note under the figure instead of being drawn.
 
 ![Figure 3.1 — Main parts of the system](diagrams/fig-3-1-dfd-level-0.svg)
 
@@ -205,7 +205,7 @@ This zooms into process 4.0. The technician opens a job assigned to their crew, 
 
 ## Chapter 4: Use Cases
 
-A use case is one thing a user does with the system. CivicPulse has six main use cases. Figure 4.1 shows who does each one. Note that everyone must sign in first (UC-01) before doing UC-02 to UC-06, except viewing the public map.
+A use case is one thing a user does with the system. CivicPulse has eight use cases. Figure 4.1 shows who does each one, with a line from every actor to every use case they perform. Everyone except the guest must sign in first (UC-01).
 
 ![Figure 4.1 — Use cases](diagrams/fig-4-1-use-case-diagram.svg)
 
@@ -263,6 +263,24 @@ A use case is one thing a user does with the system. CivicPulse has six main use
 | **Main steps** | 1. Citizen opens the finished report and looks at the before/after photos. 2. Citizen confirms, and the report becomes `CLOSED`, or reopens it with feedback, and it becomes `REOPENED` and returns to the dispatch queue. |
 | **If something goes wrong** | Only the citizen who reported the problem can confirm or reopen it, and only while it is `PENDING_CONFIRMATION`. |
 
+#### UC-07: Manage zones, crews, users, and statistics
+
+| Item | Details |
+|---|---|
+| **Actor** | Municipal Admin |
+| **Goal** | Keep the setup correct and see how the system is performing |
+| **Main steps** | 1. Admin adds, edits, or deletes zones and crews. 2. Admin changes a user's role, crew, or active status. 3. Admin views statistics: reports by status, category, and zone, crew workload, and target-time (SLA) performance. |
+| **If something goes wrong** | A zone with reports or crews linked to it cannot be deleted. A crew with active jobs cannot be deleted. The server explains why. |
+
+#### UC-08: View the public map and register
+
+| Item | Details |
+|---|---|
+| **Actor** | Guest (not signed in) |
+| **Goal** | See reported problems in the town, and optionally create an account |
+| **Main steps** | 1. Guest opens the home page and sees the public map and counts, without reporter details. 2. Guest may register with name, email, phone, and password to become a citizen. |
+| **If something goes wrong** | Registering with an email that already exists returns 409. A password under 8 characters is rejected. |
+
 ---
 
 ## Chapter 5: Data Model (Class Diagram)
@@ -314,7 +332,7 @@ The citizen picks a point on the map and submits the form. The server checks the
 
 ### 6.3 Assigning a crew and finishing a repair
 
-The officer assigns a crew; the server checks the crew is available and creates the job. Later, the technician uploads an after photo and finishes the job, and the report waits for the citizen to confirm.
+The officer assigns a crew; the server checks the report and crew are free and creates the job. Later, the technician accepts and starts the job, uploads proof photos (a separate request), then marks it finished. The server checks an after photo exists before completing the order, and the report then waits for the citizen to confirm.
 
 ![Figure 6.3 — Assigning a crew and finishing a repair](diagrams/fig-6-3-seq-dispatch-confirm.svg)
 
