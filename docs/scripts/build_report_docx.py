@@ -4,8 +4,8 @@ Build the editable Word version of the CivicPulse report.
 
 The Markdown report is the single source of truth. This script mirrors the
 PDF layout as closely as Word allows: the same navy/teal cover and headings,
-compact tables, bordered figures, headers/footers, and flowing chapters
-(no forced page break before every chapter, which wasted half-pages).
+compact tables, bordered figures, headers/footers, and a fresh page for
+each major section.
 
 Needs:  pip install python-docx cairosvg
 Run:    python3 docs/scripts/build_report_docx.py
@@ -44,6 +44,7 @@ FIGURE_WIDTH_PCT = {
     "fig-6-3-seq-dispatch-confirm.svg": 78,
     "fig-7-1-architecture-3tier.svg": 86,
     "fig-7-2-er-diagram.svg": 80,
+    "fig-5-1-class-diagram.svg": 76,
 }
 
 # Column widths (inches) for the report's recurring table shapes.
@@ -462,9 +463,6 @@ def add_table(doc, rows):
             )
             format_paragraph(paragraph, after=0, line=1.04)
     set_table_widths(table, column_widths(rows))
-    spacer = doc.add_paragraph()
-    format_paragraph(spacer, after=1, line=0.55)
-    spacer.add_run("").font.size = Pt(3)
 
 
 def figure_width(svg_path):
@@ -510,16 +508,15 @@ def add_figure(doc, alt, rel_path, tmp):
     format_paragraph(caption, before=2, after=0, line=1.04)
     paragraph_border(caption, edge="top", colour="E2E8F0", size="5", space="4")
 
-    spacer = doc.add_paragraph()
-    format_paragraph(spacer, after=1, line=0.55)
-    spacer.add_run("").font.size = Pt(3)
-
 
 def add_heading(doc, level, title):
     # Markdown H2 chapters become Word Heading 1, H3 -> Heading 2, H4 -> 3.
     word_level = {2: 1, 3: 2, 4: 3}.get(level, 3)
     paragraph = doc.add_heading(title, level=word_level)
     if word_level == 1:
+        if title != "Table of Contents":
+            paragraph.paragraph_format.page_break_before = True
+            paragraph.paragraph_format.space_before = Pt(0)
         paragraph_border(paragraph, colour=TEAL, size="14", space="4")
     return paragraph
 

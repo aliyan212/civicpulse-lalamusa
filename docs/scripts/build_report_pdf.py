@@ -103,6 +103,7 @@ def md_to_html_sections(md_text: str) -> str:
                     "fig-6-3-seq-dispatch-confirm.svg": 78,
                     "fig-7-1-architecture-3tier.svg": 86,
                     "fig-7-2-er-diagram.svg": 80,
+                    "fig-5-1-class-diagram.svg": 76,
                 }.get(svg_file.name, width_pct)
                 svg_content = re.sub(
                     r'<svg\s+([^>]*?)width="[^"]+"\s+height="[^"]+"',
@@ -371,11 +372,10 @@ def build_html() -> str:
     page-break-after: avoid;
   }}
   h2.chapter-break {{
-    /* Chapters flow on instead of forcing a new page. This removes the
-       half-empty pages at chapter ends while the heading rule still makes
-       each chapter easy to find. */
-    page-break-before: auto;
-    margin-top: 20px;
+    /* Major sections start on a fresh page. Compact spacing and figure
+       scaling save pages inside each section instead. */
+    page-break-before: always;
+    margin-top: 0;
   }}
   h3 {{
     font-size: 11.2pt;
