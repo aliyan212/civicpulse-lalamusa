@@ -439,11 +439,14 @@ def fig_4_1_use_case():
     # lines do not cross the ovals
     b.append(plain_elbow([(915, 485), (845, 485), (845, 210), (655, 200)]))
     b.append(plain_elbow([(915, 660), (820, 660), (820, 180), (655, 185)]))
-    b.append(text(550, 840,
+    b.append(text(550, 838,
                   "Guest does not sign in. Everyone else signs in first (UC-01).",
                   size=15, fill=GREY))
+    b.append(text(550, 862,
+                  "Admin can also merge, assign and upload proof; officer can view statistics.",
+                  size=15, fill=GREY))
     save("fig-4-1-use-case-diagram.svg",
-         svg(1100, 870, "Figure 4.1 — What each user can do", "\n".join(b)))
+         svg(1100, 895, "Figure 4.1 — What each user can do", "\n".join(b)))
 
 
 def fig_5_1_data_model():
@@ -476,7 +479,7 @@ def fig_5_1_data_model():
     b.append(arrow(395, 475, 640, 475))                              # report -> orders
     b.append(arrow(760, 550, 760, 620))                              # order -> proofs
     b.append(arrow(160, 577, 160, 620))                              # report -> history
-    b.append(label(550, 88, "1 crew : many technicians (users)"))
+    b.append(label(550, 88, "1 crew : 0..many technicians (users)"))
     b.append(label(215, 335, "1 : many"))
     b.append(label(455, 322, "1 : many"))
     b.append(label(732, 178, "1:many"))
@@ -545,10 +548,10 @@ def fig_6_2_seq_report():
         ["Citizen", "React app\n(browser)", "Express API", "Database"],
         [(0, 1, "1. Pin location, fill form, add photo", False),
          (1, 2, "2. Send report with token", False),
-         (2, 2, "3. Check token and input are valid", False),
+         (2, 2, "3. Check token + input", False),
          (2, 3, "4. Find zone, look for duplicates", False),
-         (3, 2, "5. Zone, possible duplicates (250 m)", True),
-         (2, 3, "6. Save report (SUBMITTED) and history", False),
+         (3, 2, "5. Zone + possible duplicates", True),
+         (2, 3, "6. Save report + history", False),
          (2, 1, "7. Tracking code and duplicate warning", True),
          (1, 0, "8. Show tracking code", True)],
     )
@@ -659,7 +662,7 @@ def fig_7_2_er():
     b.append(label(1028, 380, "dispatcher\n1 : many"))
     b.append(label(1045, 672, "uploaded by\n1 : many"))
     b.append(label(450, 68, "changed by: 1 user : many history rows"))
-    b.append(label(520, 607, "merged into\nmain report"))
+    b.append(label(520, 607, "0..many duplicates\nmerged into main"))
     b.append(text(575, 900,
                   "PK = main ID of the row.  FK = ID of a row in another table.  Arrows go from the one to the many.",
                   size=15, fill=GREY))

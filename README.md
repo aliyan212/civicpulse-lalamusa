@@ -2,7 +2,7 @@
 
 CivicPulse is a university Software Engineering project for Lalamusa, Pakistan. Citizens report problems like potholes, broken streetlights, water leaks, and blocked drains on a map. A dispatch officer merges duplicate reports and assigns a field crew. The crew uploads before/after proof photos, and the citizen confirms the repair or reopens it.
 
-The full report is in [docs/CivicPulse_Project_Report.md](docs/CivicPulse_Project_Report.md) (also as HTML and PDF in the same folder). Testing is explained in [docs/TESTING.md](docs/TESTING.md).
+The full report is in [docs/CivicPulse_Project_Report.md](docs/CivicPulse_Project_Report.md) (also as HTML, PDF, and an editable Word .docx in the same folder). The Markdown is the source: edit it, then regenerate the others with `docs/scripts/build_report_pdf.py` and `docs/scripts/build_report_docx.py`. Testing is explained in [docs/TESTING.md](docs/TESTING.md).
 
 ## What is in this project
 

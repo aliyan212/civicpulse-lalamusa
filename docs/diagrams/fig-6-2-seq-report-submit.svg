@@ -23,13 +23,13 @@
 <line x1="413.3333333333333" y1="273" x2="686.6666666666666" y2="273" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="550.0" y="260.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">2. Send report with token</text>
 <path d="M686.6666666666666 331 L741.6666666666666 331 L741.6666666666666 361 L686.6666666666666 361" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="754.6666666666666" y="351.25" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check token and input are valid</text>
+<text x="754.6666666666666" y="351.25" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check token + input</text>
 <line x1="686.6666666666666" y1="389" x2="960.0" y2="389" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="823.3333333333333" y="376.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">4. Find zone, look for duplicates</text>
 <line x1="960.0" y1="447" x2="686.6666666666666" y2="447" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="823.3333333333333" y="434.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Zone, possible duplicates (250 m)</text>
+<text x="823.3333333333333" y="434.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Zone + possible duplicates</text>
 <line x1="686.6666666666666" y1="505" x2="960.0" y2="505" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="823.3333333333333" y="492.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Save report (SUBMITTED) and history</text>
+<text x="823.3333333333333" y="492.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Save report + history</text>
 <line x1="686.6666666666666" y1="563" x2="413.3333333333333" y2="563" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
 <text x="550.0" y="550.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">7. Tracking code and duplicate warning</text>
 <line x1="413.3333333333333" y1="621" x2="140.0" y2="621" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>

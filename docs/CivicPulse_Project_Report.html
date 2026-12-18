@@ -646,12 +646,12 @@
 </div><figcaption>Figure 3.3 — Repair work and proof photos</figcaption></figure>
 <h2 id="chapter-4-use-cases" class="chapter-break">Chapter 4: Use Cases</h2>
 <p>A use case is one thing a user does with the system. CivicPulse has eight use cases. Figure 4.1 shows who does each one, with a line from every actor to every use case they perform. Everyone except the guest must sign in first (UC-01).</p>
-<figure class="diagram-figure"><div class="svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;" viewBox="0 0 1100 870" role="img">
+<figure class="diagram-figure"><div class="svg-wrap"><svg xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;" viewBox="0 0 1100 895" role="img">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1e293b"/></marker>
 <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
 </defs>
-<rect x="0" y="0" width="1100" height="870" fill="white"/>
+<rect x="0" y="0" width="1100" height="895" fill="white"/>
 <text x="40" y="50" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:25px;font-weight:bold;fill:#1e293b">Figure 4.1 — What each user can do</text>
 <rect x="305" y="95" width="490" height="700" rx="14" fill="#f8fafc" stroke="#0f766e" stroke-width="2"/>
 <text x="550" y="132" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:19px;font-weight:bold;fill:#115e59">CivicPulse</text>
@@ -726,7 +726,8 @@
 <line x1="915" y1="680" x2="690" y2="665" stroke="#94a3b8" stroke-width="2"/>
 <path d="M915 485 L845 485 L845 210 L655 200" fill="none" stroke="#94a3b8" stroke-width="2"/>
 <path d="M915 660 L820 660 L820 180 L655 185" fill="none" stroke="#94a3b8" stroke-width="2"/>
-<text x="550" y="840" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">Guest does not sign in. Everyone else signs in first (UC-01).</text>
+<text x="550" y="838" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">Guest does not sign in. Everyone else signs in first (UC-01).</text>
+<text x="550" y="862" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">Admin can also merge, assign and upload proof; officer can view statistics.</text>
 </svg>
 </div><figcaption>Figure 4.1 — Use cases</figcaption></figure>
 <h4 id="uc-01-sign-in">UC-01: Sign in</h4>
@@ -811,8 +812,8 @@
 <line x1="395" y1="475" x2="640" y2="475" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
 <line x1="760" y1="550" x2="760" y2="620" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
 <line x1="160" y1="577" x2="160" y2="620" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="404" y="74" width="291" height="28" fill="white"/>
-<text x="550" y="93.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 crew : many technicians (users)</text>
+<rect x="392" y="74" width="316" height="28" fill="white"/>
+<text x="550" y="93.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 crew : 0..many technicians (users)</text>
 <rect x="174" y="321" width="81" height="28" fill="white"/>
 <text x="215" y="340.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
 <rect x="414" y="308" width="81" height="28" fill="white"/>
@@ -903,13 +904,13 @@
 <line x1="413.3333333333333" y1="273" x2="686.6666666666666" y2="273" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="550.0" y="260.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">2. Send report with token</text>
 <path d="M686.6666666666666 331 L741.6666666666666 331 L741.6666666666666 361 L686.6666666666666 361" fill="none" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="754.6666666666666" y="351.25" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check token and input are valid</text>
+<text x="754.6666666666666" y="351.25" text-anchor="start" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">3. Check token + input</text>
 <line x1="686.6666666666666" y1="389" x2="960.0" y2="389" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
 <text x="823.3333333333333" y="376.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">4. Find zone, look for duplicates</text>
 <line x1="960.0" y1="447" x2="686.6666666666666" y2="447" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
-<text x="823.3333333333333" y="434.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Zone, possible duplicates (250 m)</text>
+<text x="823.3333333333333" y="434.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">5. Zone + possible duplicates</text>
 <line x1="686.6666666666666" y1="505" x2="960.0" y2="505" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
-<text x="823.3333333333333" y="492.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Save report (SUBMITTED) and history</text>
+<text x="823.3333333333333" y="492.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">6. Save report + history</text>
 <line x1="686.6666666666666" y1="563" x2="413.3333333333333" y2="563" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
 <text x="550.0" y="550.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">7. Tracking code and duplicate warning</text>
 <line x1="413.3333333333333" y1="621" x2="140.0" y2="621" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow-grey)"/>
@@ -1119,9 +1120,9 @@
 <text x="1045" y="687.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">1 : many</text>
 <rect x="283" y="54" width="333" height="28" fill="white"/>
 <text x="450" y="73.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">changed by: 1 user : many history rows</text>
-<rect x="467" y="583" width="106" height="48" fill="white"/>
-<text x="520" y="602.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">merged into</text>
-<text x="520" y="622.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">main report</text>
+<rect x="437" y="583" width="165" height="48" fill="white"/>
+<text x="520" y="602.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">0..many duplicates</text>
+<text x="520" y="622.25" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#1e293b">merged into main</text>
 <text x="575" y="900" text-anchor="middle" style="font-family:Arial, Helvetica, sans-serif;font-size:15px;font-weight:normal;fill:#64748b">PK = main ID of the row.  FK = ID of a row in another table.  Arrows go from the one to the many.</text>
 </svg>
 </div><figcaption>Figure 7.2 — Database tables</figcaption></figure>
