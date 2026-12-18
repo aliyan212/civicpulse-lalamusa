@@ -82,10 +82,31 @@ def md_to_html_sections(md_text: str) -> str:
             svg_file = DOCS_DIR / rel_path
             if svg_file.exists() and svg_file.suffix.lower() == ".svg":
                 svg_content = svg_file.read_text(encoding="utf-8")
-                # Make SVG responsive inside figure container
+                # Scale tall diagrams down a little; wide diagrams use the full
+                # text width. This keeps labels readable while avoiding the
+                # large blank areas caused by forcing every figure to 100%.
+                view_box = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg_content)
+                width_pct = 100
+                if view_box:
+                    ratio = float(view_box.group(2)) / float(view_box.group(1))
+                    if ratio > 0.80:
+                        width_pct = 82
+                    elif ratio > 0.70:
+                        width_pct = 88
+                    elif ratio > 0.60:
+                        width_pct = 94
+                # A few figures sit immediately before another large figure.
+                # Slightly smaller widths let the following heading and figure
+                # share the page instead of leaving half of it blank.
+                width_pct = {
+                    "fig-6-2-seq-report-submit.svg": 84,
+                    "fig-6-3-seq-dispatch-confirm.svg": 78,
+                    "fig-7-1-architecture-3tier.svg": 86,
+                    "fig-7-2-er-diagram.svg": 80,
+                }.get(svg_file.name, width_pct)
                 svg_content = re.sub(
                     r'<svg\s+([^>]*?)width="[^"]+"\s+height="[^"]+"',
-                    r'<svg \1style="width:100%;height:auto;display:block;"',
+                    rf'<svg \1style="width:{width_pct}%;height:auto;display:block;margin:0 auto;"',
                     svg_content,
                     count=1,
                 )
@@ -122,7 +143,7 @@ def md_to_html_sections(md_text: str) -> str:
                 cols = [c.strip() for c in lines[i].strip().strip("|").split("|")]
                 rows.append(cols)
                 i += 1
-            tbl = ['<table class="report-table"><thead><tr>']
+            tbl = [f'<table class="report-table cols-{len(headers)}"><thead><tr>']
             for h in headers:
                 tbl.append(f"<th>{inline_fmt(h)}</th>")
             tbl.append("</tr></thead><tbody>")
@@ -190,7 +211,7 @@ def build_html() -> str:
 <style>
   @page {{
     size: A4 portrait;
-    margin: 18mm 16mm 18mm 16mm;
+    margin: 14mm 14mm 14mm 14mm;
     @top-left {{
       content: "CivicPulse — Civic Utility & Road Hazard Dispatch Tracker";
       font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
@@ -228,8 +249,8 @@ def build_html() -> str:
   * {{ box-sizing: border-box; }}
   body {{
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
-    font-size: 9.6pt;
-    line-height: 1.52;
+    font-size: 9.3pt;
+    line-height: 1.40;
     color: #1E293B;
     margin: 0;
     padding: 0;
@@ -341,34 +362,37 @@ def build_html() -> str:
     max-width: 100%;
   }}
   h2 {{
-    font-size: 16pt;
+    font-size: 15pt;
     font-weight: 800;
     color: #0F2942;
     border-bottom: 2.5px solid #0D7490;
-    padding-bottom: 5px;
-    margin: 18px 0 12px 0;
+    padding-bottom: 4px;
+    margin: 16px 0 9px 0;
     page-break-after: avoid;
   }}
   h2.chapter-break {{
-    page-break-before: always;
-    margin-top: 0;
+    /* Chapters flow on instead of forcing a new page. This removes the
+       half-empty pages at chapter ends while the heading rule still makes
+       each chapter easy to find. */
+    page-break-before: auto;
+    margin-top: 20px;
   }}
   h3 {{
-    font-size: 11.8pt;
+    font-size: 11.2pt;
     font-weight: 700;
     color: #0F2942;
-    margin: 15px 0 7px 0;
+    margin: 10px 0 4px 0;
     page-break-after: avoid;
   }}
   h4 {{
-    font-size: 10.2pt;
+    font-size: 9.8pt;
     font-weight: 700;
     color: #0D7490;
-    margin: 12px 0 5px 0;
+    margin: 10px 0 4px 0;
     page-break-after: avoid;
   }}
   p {{
-    margin: 0 0 8px 0;
+    margin: 0 0 5px 0;
     text-align: left;
   }}
   a {{
@@ -384,20 +408,20 @@ def build_html() -> str:
     border-radius: 3px;
   }}
   ul, ol {{
-    margin: 4px 0 10px 0;
+    margin: 3px 0 7px 0;
     padding-left: 20px;
   }}
   li {{
-    margin-bottom: 3px;
+    margin-bottom: 2px;
   }}
 
   /* Tables */
   table.report-table {{
     width: 100%;
     border-collapse: collapse;
-    margin: 8px 0 14px 0;
-    font-size: 8.5pt;
-    line-height: 1.4;
+    margin: 6px 0 10px 0;
+    font-size: 8.2pt;
+    line-height: 1.34;
     page-break-inside: auto;
   }}
   table.report-table thead {{
@@ -412,22 +436,33 @@ def build_html() -> str:
     color: #FFFFFF;
     font-weight: 700;
     text-align: left;
-    padding: 6.5px 8px;
+    padding: 4.5px 6px;
     border: 1px solid #0F2942;
   }}
   table.report-table td {{
-    padding: 5.5px 8px;
+    padding: 3.6px 6px;
     border: 1px solid #CBD5E1;
     vertical-align: top;
   }}
   table.report-table tbody tr:nth-child(even) td {{
     background: #F8FAFC;
   }}
+  table.report-table.cols-4 {{
+    font-size: 7.9pt;
+  }}
+  table.report-table.cols-5 {{
+    font-size: 7.6pt;
+    line-height: 1.28;
+  }}
+  table.report-table.cols-5 th,
+  table.report-table.cols-5 td {{
+    padding: 3px 4px;
+  }}
 
   /* Diagram Figures */
   figure.diagram-figure {{
-    margin: 10px 0 16px 0;
-    padding: 10px;
+    margin: 7px 0 11px 0;
+    padding: 6px;
     border: 1px solid #CBD5E1;
     border-radius: 8px;
     background: #FFFFFF;
@@ -439,11 +474,11 @@ def build_html() -> str:
   }}
   figure.diagram-figure figcaption {{
     text-align: center;
-    font-size: 8.6pt;
+    font-size: 8.3pt;
     font-weight: 600;
     color: #475569;
-    margin-top: 7px;
-    padding-top: 6px;
+    margin-top: 5px;
+    padding-top: 4px;
     border-top: 1px solid #E2E8F0;
   }}
 
@@ -459,7 +494,7 @@ def build_html() -> str:
     }}
     .report-body {{
       background: #FFFFFF;
-      padding: 18mm 16mm;
+      padding: 14mm;
     }}
   }}
 </style>
